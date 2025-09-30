@@ -43,5 +43,9 @@ The jump pads are now centralised on one point allowing for last second changes 
 <img width="1932" height="1083" alt="8_1_RavineExtraDetail" src="https://github.com/user-attachments/assets/39ef2375-0d2f-493c-91ba-9dccdbbebd5f" />
 <img width="1920" height="1080" alt="8_2_RavineMinimal" src="https://github.com/user-attachments/assets/1a141109-511d-456c-bed8-0b9541f1ec42" />
 
-When getting feedback on the design, I was met with lots of positive feedback. The map was easy for players to imagine playing, making it heuristically accessible. The sniper towers having vision cones also helped with this, showing which routes were safe and which ones were more risky.
+When getting feedback on the design, I was met with lots of positive feedback. The map was easy for players to imagine playing, making it heuristically accessible. The sniper towers having vision cones also helped with this, showing which routes were safe and which ones were more risky. After learning more about the important heuristics to focus on, as well as seeing other map designs, I wanted to give the areas memorable names for a few reasons:
+
+* Accessibility: easier to learn map layout
+* Helps make the map feel more real / immersive
+* Helps with decor and designing cover later on - minecarts in mineshafts, cranes and shacks overground etc.
 
