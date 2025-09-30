@@ -1,15 +1,15 @@
 
 ## Week 1
 
-My first concept for the map is a TDM arena with a huge ravine split in the middle. The surface around and air above the ravine should be a hotpsot for combat as both teams use various routes - jump pads, bridges and even undeground mineshafts - to access control points further from their spawn.
+My first concept for the map is a TDM arena with a huge ravine split in the middle. The surface around, above and even in the ravine contains various routes - jump pads, bridges and even undeground mineshafts - to access control points further from their spawn.
 
 Potential issues with this idea could be the map being too open and discouraging close quarters combat. I may have to get creative with natural terrain or structures to break up the open field around the ravine.
 
-I started off with the basic elements of a control point map - the two teams spawn points and control points. To try and make the layout fair in terms of distance from spawn to capture points, i did research on existing maps for similar game modes and games to Lyra. Badlands from TF2 stuck out to me with three of its capture points roughly follow a diagonal line severing the map in two. [TODO: Reference Badlands TF2 as inspriation for diagonal layout]
+I started off with the basic elements of a control point map - team spawn points and 3 control points. To try and make the layout fair in terms of distance from spawn to capture points, i did research on existing maps for similar game modes and games to Lyra. Badlands from TF2 stuck out to me with three of its capture points roughly following a diagonal line severing the map in two. [TODO: Reference Badlands TF2 as inspriation for diagonal layout]
 
 <img width="1236" height="695" alt="image" src="https://github.com/user-attachments/assets/be2ce7c7-3177-4a0a-9758-5354859a1b4e" />
 
-By this point I also included two jump pads between a teams spawn to get them towards the further two points. My idea is for these to reduce the long walks for players who want to get back into the action, whilst also giving the enemy team a visual warning (players flying in a giant arc across the map) to suggest enemy players are pushing closer to their spawn.
+Noticing how far each team has to walk to get to the opposite point, I also included two jump pads right next to spawn to get them towards the further two points. My idea is for these to reduce the long walks for players who want to get back into the action, whilst also giving the enemy team a visual warning (players flying in a giant arc across the map) to suggest enemy players are pushing closer to their spawn.
 
 
 This worked with my ravine idea, as having it cut perpendicular to the capture points would create a capture point on each teams side of the ravine, and a central B point directly centered between the spawns, perhaps on a bridge or even underground. I realised this would create two hotspots for combat at the north and south of the maps.
