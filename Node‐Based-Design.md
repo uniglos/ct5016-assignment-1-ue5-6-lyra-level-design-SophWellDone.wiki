@@ -1,0 +1,46 @@
+My first concept for the map is a TDM arena with a huge ravine split in the middle. The surface around and air above the ravine should be a hotpsot for combat as both teams use various routes - jump pads, bridges and even undeground mineshafts - to access control points further from their spawn.
+
+Potential issues with this idea could be the map being too open and discouraging close quarters combat. I may have to get creative with natural terrain or structures to break up the open field around the ravine.
+
+I started off with the basic elements of a control point map - the two teams spawn points and control points. To try and make the layout fair in terms of distance from spawn to capture points, i did research on existing maps for similar game modes and games to Lyra. Badlands from TF2 stuck out to me with three of its capture points roughly follow a diagonal line severing the map in two. [TODO: Reference Badlands TF2 as inspriation for diagonal layout]
+
+<img width="1236" height="695" alt="image" src="https://github.com/user-attachments/assets/be2ce7c7-3177-4a0a-9758-5354859a1b4e" />
+
+By this point I also included two jump pads between a teams spawn to get them towards the further two points. My idea is for these to reduce the long walks for players who want to get back into the action, whilst also giving the enemy team a visual warning (players flying in a giant arc across the map) to suggest enemy players are pushing closer to their spawn.
+
+
+This worked with my ravine idea, as having it cut perpendicular to the capture points would create a capture point on each teams side of the ravine, and a central B point directly centered between the spawns, perhaps on a bridge or even underground. I realised this would create two hotspots for combat at the north and south of the maps.
+
+<img width="1235" height="697" alt="image" src="https://github.com/user-attachments/assets/93660109-ebfd-44dd-a246-fde1554655a4" />
+
+After adding in these two spots, i realised the map was looking very plain and symmetrical. I added more routes to the closer control points, as well as letting jump pad users rush straight towards the middle point
+
+<img width="1238" height="701" alt="image" src="https://github.com/user-attachments/assets/26e20537-aee3-46b4-a032-cc2f683d5582" />
+
+I decided to modifiy the outer shape of the map to reduce the length of some edges. This had the unintended consequence of making the new 'flank' routes in dotted lines actually be more direct and therefore more popular.
+
+<img width="1234" height="694" alt="4_oopsflankisnewmain" src="https://github.com/user-attachments/assets/87ea8189-15e7-4ff2-a2dc-27bc28e936ee" />
+
+ I chose the simplest fix for now and simply switched these round! I also added alternative routes into point B, but to stop it becoming too hard to defend I decided to make them jump pads to make them one way routes.
+
+<img width="1453" height="916" alt="image" src="https://github.com/user-attachments/assets/fbe2282d-1954-4d95-bf67-b1c673aff85a" />
+
+As labeled above I also realised a new issue: the white nodes outside of a teams spawn could lead to spawncamping. The enemy team is too incentivised to capture and defend this room as it leads to several routes out of spawn and a capture point.
+
+<img width="1453" height="813" alt="image" src="https://github.com/user-attachments/assets/cc3a5a99-6da6-4965-af9e-d0375dcdea4f" />
+
+I changed the area near spawn to give more routes to the respawning team to avoid having a chokepoint from the spawn room. I also added new sniper towers I added in brown help players defend by providing visibility into the point and parts of the combat hotspot behind it, whilst being hard to capture as the path into them is behind the capture point.
+
+The last new nodes i want to add for now are an alternative path into the main point and sniper towers.
+
+<img width="1363" height="813" alt="image" src="https://github.com/user-attachments/assets/1b34430a-400a-4293-b144-350a99dba009" />
+ 
+
+I was now happy with the flow of the map. Capture points A and C are mirrored. Defenders have a sniper tower that cover parts of the point and the longer flank route on the outside, whilst attackers have the flank route and the main hotspot route to push from.
+
+The jump pads are now centralised on one point allowing for last second changes in players plans without annoying backtracking. They are also hard to abuse by the enemy team as their only access points are from spawn or through the main combat zones outside of points. Point B is the hardest to capture and defend, with the direct routes pushing through the enemy sniper towers vision cone or the north/south entries going through a central combat zone.
+
+<img width="1932" height="1083" alt="8_1_RavineExtraDetail" src="https://github.com/user-attachments/assets/39ef2375-0d2f-493c-91ba-9dccdbbebd5f" />
+<img width="1920" height="1080" alt="8_2_RavineMinimal" src="https://github.com/user-attachments/assets/1a141109-511d-456c-bed8-0b9541f1ec42" />
+
+
