@@ -1,3 +1,6 @@
+
+## Week 1
+
 My first concept for the map is a TDM arena with a huge ravine split in the middle. The surface around and air above the ravine should be a hotpsot for combat as both teams use various routes - jump pads, bridges and even undeground mineshafts - to access control points further from their spawn.
 
 Potential issues with this idea could be the map being too open and discouraging close quarters combat. I may have to get creative with natural terrain or structures to break up the open field around the ravine.
@@ -44,8 +47,8 @@ The jump pads are now centralised on one point allowing for last second changes 
 <img width="1920" height="1080" alt="8_2_RavineMinimal" src="https://github.com/user-attachments/assets/1a141109-511d-456c-bed8-0b9541f1ec42" />
 
 
-*** Week 2 ***
-
+***
+## Week 2
 
 When getting feedback on the design, I was met with lots of positive feedback. The map was easy for players to imagine playing, making it heuristically accessible. The sniper towers having vision cones also helped with this, showing which routes were safe and which ones were more risky. After learning more about the important heuristics to focus on, as well as seeing other map designs, I wanted to give the areas memorable names for a few reasons:
 
