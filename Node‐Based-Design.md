@@ -50,14 +50,23 @@ The jump pads are now centralised on one point allowing for last second changes 
 ***
 ## Week 2
 
-When getting feedback on the design, I was met with lots of positive feedback. The map was easy for players to imagine playing, making it heuristically accessible. The sniper towers having vision cones also helped with this, showing which routes were safe and which ones were more risky. After learning more about the important heuristics to focus on, as well as seeing other map designs, I wanted to give the areas memorable names for a few reasons:
+When getting feedback on the design, I was met with lots of positive feedback. The map was easy for players to imagine playing, making it heuristically accessible. The sniper towers having vision cones also helped with this, showing which routes were safe and which ones were more risky.
+
+One last step before hand is making a Melan diagram to show the decisions in the layout. This is an even more stripped down representation and can reveal any areas where the map seems more complicated than it is.
+
+<img width="1378" height="811" alt="MelanDiagram" src="https://github.com/user-attachments/assets/f2f97438-fa01-4288-8132-a1b705cdd94e" />
+
+I am mostly happy with this layout, even if it seems a little hexagonal in the centre. The whole map is circular and has no dead ends except nearby sniper areas. I did have one idea after reading an article about game design that cited figure 8s as 'a very interesting shape for major flow' and are even superior to simple circuits due to having an 'additional major flow path that cuts through half the circumference of the circle.'. I modified the area around B to link the jump pad landings and combat zones to create this.
+
+<img width="1920" height="1080" alt="NodeBasedLayout" src="https://github.com/user-attachments/assets/d194fe72-c1e0-471b-9e18-1bd65044552d" />
+<img width="1378" height="811" alt="MelanDiagram" src="https://github.com/user-attachments/assets/39cc40e7-c52d-4489-8bdb-a6869ebc03e4" />
+
+After learning more about the important heuristics to focus on, as well as seeing other map designs, I wanted to give the areas memorable names for a few reasons:
 
 * Accessibility: easier to learn map layout
 * Helps make the map feel more real / immersive
 * Helps with decor and designing cover later on - minecarts in mineshafts, cranes and shacks overground etc.
 
-One last step before hand is making a Melan diagram to show the decisions in the layout. This is an even more stripped down representaion and can reveal any areas where the map seems more complicated than it is.
+# Bibliography
 
-<img width="1378" height="811" alt="MelanDiagram" src="https://github.com/user-attachments/assets/f2f97438-fa01-4288-8132-a1b705cdd94e" />
-
-I am happy with this layout, even if it seems a little hexagonal in the centre.
+Stout, M. (2008). Designing FPS Multiplayer Maps – Part 1 – ‘On Game Design’. [online] Available at: https://www.ongamedesign.net/designing-fps-multiplayer-maps-part-1/.
