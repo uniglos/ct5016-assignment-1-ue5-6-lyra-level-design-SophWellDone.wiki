@@ -1,7 +1,7 @@
 
 ## Week 1
 
-My first concept for the map is a TDM arena with a huge ravine split in the middle. The surface around, above and even in the ravine contains various routes - jump pads, bridges and even undeground mineshafts - to access control points further from their spawn.
+My first concept for the map is a control map with a huge ravine split in the middle. The surface around, above and even in the ravine contains various routes - jump pads, bridges and even undeground mineshafts - to access control points further from their spawn.
 
 Potential issues with this idea could be the map being too open and discouraging close quarters combat. I may have to get creative with natural terrain or structures to break up the open field around the ravine.
 
