@@ -1,0 +1,2 @@
+- Changed dash to allow jumps midway through
+- Changed air control and friction, big bursts of speed!
