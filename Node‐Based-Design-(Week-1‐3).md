@@ -1,5 +1,5 @@
 
-## Week 1
+# Week 1
 
 My first concept for the map is a control map with a huge ravine split in the middle. The surface around, above and even in the ravine contains various routes - jump pads, bridges and even undeground mineshafts - to access control points further from their spawn.
 
@@ -48,7 +48,9 @@ The jump pads are now centralised on one point allowing for last second changes 
 
 
 ***
-## Week 2
+# Week 2
+
+##Melan Diagram
 
 When getting feedback on the design, I was met with lots of positive feedback. The map was easy for players to imagine playing, making it heuristically accessible. The sniper towers having vision cones also helped with this, showing which routes were safe and which ones were more risky.
 
@@ -68,6 +70,13 @@ After learning more about the important heuristics to focus on, as well as seein
 * Accessibility: easier to learn map layout
 * Helps make the map feel more real / immersive
 * Helps with decor and designing cover later on - minecarts in mineshafts, cranes and shacks overground etc.
+
+
+##Node Naming
+
+<img width="1920" height="1080" alt="NodeBasedLayout" src="https://github.com/user-attachments/assets/206f1d31-304a-424e-b9c5-30fa3fd6ce92" />
+
+I started with the 3 capture points and 2 combat arenas between them, labeled in blue. My first idea was to have the biggest mine (motherlode) be the central capture point, and then i realised I could have other collections of crystals be the other capture points. This is what inspired the northern mountain theme and mine, with some already mined crystals stored at the south point in refinery. This splits the map into 3 main segments - the mountain area in the northwest, a central ravine mine, and a small factory/storage area for the miners in the southeast. I also started imagining the flank routes being an adandonded deposit for the factory and a spacewalk, or a dark corridor with lots of starry crystals for spacewalk in the factory.
 
 # Bibliography
 
