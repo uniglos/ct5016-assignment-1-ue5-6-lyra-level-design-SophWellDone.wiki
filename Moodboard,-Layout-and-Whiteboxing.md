@@ -18,4 +18,4 @@ Credits (Top to bottom, left to right):
 * StylizedFantasyPickaxe - https://sketchfab.com/3d-models/stylized-fantasy-pickaxe-1caef075e6a54d0f8ee3550d9aab4785
 
 
-While finding real life ravines to base the map on, I found out about the Fjaðrárgljúfur Canyon in Iceland. 
+I decided to create a colour palette for if I get a chance to customise flat colour for the environment in the level, with deep purple rock, green grass and neon pink crystals. While finding real life ravines to base the map on, I found out about the Fjaðrárgljúfur Canyon in Iceland which is similar to my vision, making it a useful example to check my levels central ravine/canyon against after each iteration!
