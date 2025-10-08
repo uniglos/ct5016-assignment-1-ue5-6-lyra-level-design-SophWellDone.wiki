@@ -19,3 +19,15 @@ Credits (Top to bottom, left to right):
 
 
 I decided to create a colour palette for if I get a chance to customise flat colour for the environment in the level, with deep purple rock, green grass and neon pink crystals. While finding real life ravines to base the map on, I found out about the Fjaðrárgljúfur Canyon in Iceland which is similar to my vision, making it a useful example to check my levels central ravine/canyon against after each iteration!
+
+## Map Layout
+
+Turning all these concepts into a full map layout was quite a daunting task, so I decided to start by just using boxes and focusing on the main diagonal (named locations in blue) until i was happy to move on for the time being.
+
+<img width="1920" height="1081" alt="Map Layout_15_36" src="https://github.com/user-attachments/assets/0bd9bcb6-f317-4ce1-b4f7-8a71eb451143" />
+
+(when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
+
+
+# Bibliography
+Gamedevs.org. (2000). The Art and Science of Level Design. [online] Available at: https://www.gamedevs.org/uploads/the-art-science-of-level-design.doc [Accessed 8 Oct. 2025].
