@@ -31,9 +31,13 @@ Turning all these concepts into a full map layout was quite a daunting task, so 
 
 The first part I focused on is the red/mountain team spawn, capture point A and the closest combat zone to them.
 
-One tool i used alot when designing the cover in my map was boxes for half cover. This was inspired by Valorant, a very popular competitive FPS game. Haven (pictured below) use boxes frequently to create both half-cover, whilst letting players climb ontop of them to hold more vertical positions.
+One tool i used alot when designing the cover in my map was boxes for half cover. This was inspired by Valorant, a very popular competitive FPS game. Haven (pictured below) use boxes frequently to create both half-cover, whilst letting players climb ontop of them to hold more vertical positions. 
 
 <img alt="HavenScreenshot" src="https://github.com/user-attachments/assets/56a28d95-c184-4d52-8af4-228d97fbb43d" />
+
+I enjoyed playing with inclines and stairs, creating arenas that are more exciting than just flat ground without completely seperate floors like in a building. It gives the team on the higher area a slight height advantage as they can shoot from a more comfortable angle without revealing as much of their body.
+
+My final big change was splitting some routes into two. My first example of this is between Cavern and the Point A. This is to help keep movement flowing. If A was heavily defended, the only other option would be to go all the way back round and go through spacewalk. This takes a long time, so i decided to give the attackers from cavern a new route so they can push through two different corridors, giving them a chance to take the defenders by surprise without such a long reroute.
 
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
