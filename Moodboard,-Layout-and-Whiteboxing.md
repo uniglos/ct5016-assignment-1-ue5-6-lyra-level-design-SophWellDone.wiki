@@ -22,9 +22,12 @@ I decided to create a colour palette for if I get a chance to customise flat col
 
 ## Map Layout
 
-Turning all these concepts into a full map layout was quite a daunting task, so I decided to start by just using boxes and focusing on the main diagonal (named locations in blue) until i was happy to move on for the time being.
+Turning all these concepts into a full map layout was quite a daunting task, so I decided to start by just using recreating my node layour with boxes and focusing on a small section at a time.
 
 <img alt="Map Layout_15_36" src="https://github.com/user-attachments/assets/0bd9bcb6-f317-4ce1-b4f7-8a71eb451143" />
+
+
+### Capture Point A
 
 The first part I focused on is the red/mountain team spawn, capture point A and the closest combat zone to them.
 
