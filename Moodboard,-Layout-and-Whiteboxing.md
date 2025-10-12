@@ -32,7 +32,7 @@ Turning all these concepts into a full map layout was quite a daunting task, so 
 
 The first part I focused on is the red/mountain team spawn, capture point A and the closest combat zone to them.
 
-One tool i used alot when designing the cover in my map was boxes for half cover. This was inspired by Valorant, a very popular competitive FPS game. Haven (pictured below) use boxes frequently to create both half-cover, whilst letting players climb ontop of them to hold more vertical positions. 
+One tool i used alot when designing the cover in my map was half-cover sized boxes. This was inspired by Valorant, a very popular competitive FPS game. Haven (pictured below) use these frequently to create half or 3/4 cover, whilst letting players climb ontop of them to hold more vertical positions. 
 
 <img alt="HavenScreenshot" src="https://github.com/user-attachments/assets/56a28d95-c184-4d52-8af4-228d97fbb43d" />
 
