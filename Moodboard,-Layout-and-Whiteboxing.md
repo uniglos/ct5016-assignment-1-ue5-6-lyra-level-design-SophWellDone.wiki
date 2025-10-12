@@ -28,7 +28,7 @@ Turning all these concepts into a full map layout was quite a daunting task, so 
 
 
 ### Capture Point A
-<img width="1455" height="640" alt="A_Site_2025_10_12" src="https://github.com/user-attachments/assets/0b1dd03a-7792-4565-b027-eb559fd1fbc5" />
+<img alt="A_Site_2025_10_12" src="https://github.com/user-attachments/assets/0b1dd03a-7792-4565-b027-eb559fd1fbc5" />
 
 The first part I focused on is the red/mountain team spawn, capture point A and the closest combat zone to them.
 
