@@ -47,7 +47,7 @@ With a playtest coming up the week after, I needed to get started on my Unreal p
 
 My room designs ended up being a little clasutraphobic, but as the map has alot of empty unused space i could easily expand rooms whilst keeping the layout and scale i wanted to make the map feel easy to navigate.
 
-
+TODO - show off current A site, explain why angles are much more regular due to the time taken and might change later?
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
