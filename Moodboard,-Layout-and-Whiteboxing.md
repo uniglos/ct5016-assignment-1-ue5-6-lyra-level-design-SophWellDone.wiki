@@ -40,6 +40,14 @@ I enjoyed playing with inclines and stairs, creating arenas that are more exciti
 
 My final big change was splitting some routes into two. My first example of this is between Cavern and the Point A. This is to help keep movement flowing. If A was heavily defended, the only other option would be to go all the way back round and go through spacewalk. This takes a long time, so i decided to give the attackers from cavern a new route so they can push through two different corridors, giving them a chance to take the defenders by surprise without such a long reroute.
 
+# Week 4
+
+With a playtest coming up the week after, I needed to get started on my Unreal project as soon as possible. My first step was to import a texture version of my map to get the scale right before building rooms and trying to modify them later.
+<img width="1517" height="858" alt="image" src="https://github.com/user-attachments/assets/f8258846-d4ed-4500-a95d-2e187fdd78aa" />
+
+My room designs ended up being a little clasutraphobic, but as the map has alot of empty unused space i could easily expand rooms whilst keeping the layout and scale i wanted to make the map feel easy to navigate.
+
+
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
