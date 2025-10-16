@@ -49,6 +49,8 @@ My room designs ended up being a little clasutraphobic, but as the map has alot 
 
 TODO - show off current A site, explain why angles are much more regular due to the time taken and might change later?
 
+The irregular angles and detailed but poorly scaled rooms meant i would focus mainly on using my node based layout and make a detailed 2D map afterwards
+
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
 
