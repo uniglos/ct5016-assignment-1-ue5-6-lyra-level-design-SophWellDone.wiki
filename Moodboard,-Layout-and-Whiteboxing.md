@@ -57,7 +57,21 @@ The irregular angles and detailed but poorly scaled rooms meant i would focus ma
 
 The questionnaire I made splits the question into 3 categories - layout, objectives and themes. This helps me categorise feedback easily to know what parts of the map do and don't match my vision and what players enjoy. One of the theme question has intentionally wrong themes to test if its obvious the map is not too industrial or sci-fi.
 
+### Objective Questions
+
+I made sure to ask for both their team and opinion on attacking/defending seperately. This ensures the results match their expected difficulty based on proximity to the control point, as well as seeing if the points are too hard to attack/defend for any team in general.
+
+<img width="1193" height="1141" alt="image" src="https://github.com/user-attachments/assets/6e0dabd3-0e63-44b0-8032-dc49367b21cb" />
+
+
+
+### Thematic Questions
+
 <img alt="image" src="https://github.com/user-attachments/assets/4f0d21bb-9740-4898-b347-3eb1c52ce78f" />
+
+I also asked players to describe the map in a few words to get the theme in their own words.
+<img width="1127" height="144" alt="image" src="https://github.com/user-attachments/assets/e38d5033-e5d2-4c99-8d4e-d2266382aa8a" />
+
 
 
 # Bibliography
