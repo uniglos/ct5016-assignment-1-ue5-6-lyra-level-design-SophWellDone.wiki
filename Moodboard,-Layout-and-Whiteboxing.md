@@ -47,14 +47,21 @@ With a playtest coming up the week after, I needed to get started on my Unreal p
 
 My room designs ended up being a little clasutraphobic, but as the map has alot of empty unused space i could easily expand rooms whilst keeping the layout and scale i wanted to make the map feel easy to navigate.
 
+#A site 
+
 <img width="1521" height="854" alt="image" src="https://github.com/user-attachments/assets/b2449654-ba97-42ab-acda-d77d514ce7df" />
+
 
 Making A site was much more challenging than anticipated. The irregular angles and detailed but poorly scaled rooms in my current floor plan were too hard to whitebox in a reasonable amount of time, so i will focus mainly on using my node based layout and make a detailed 2D map afterwards using it and feedback. However, I was still very happy with the white box. I managed to get the general shape I wanted, my only worry is that there may be too much cover as higlighted in red below
 
 
 <img alt="A cover" src="https://github.com/user-attachments/assets/f21cb62a-2f51-4dbf-9027-1ada76fbc68e" />
 
+# Cavern (A <-> B)
+The room between A and B is called cavern. I wanted this to be a big skylit cavern, using a central crystal to provide cover. The red-highlighted route between A and where blue teams jump pad lands is riskier to avoid constant attacks on A, whilst also stopping red team from camping the jump pad landing as easily.
 
+
+<img alt="CavernRoutes" src="https://github.com/user-attachments/assets/fe2b1f12-ac42-4d2e-a23e-cb277e148bac" />
 
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
