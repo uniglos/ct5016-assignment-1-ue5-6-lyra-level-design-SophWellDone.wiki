@@ -53,6 +53,17 @@ The irregular angles and detailed but poorly scaled rooms meant i would focus ma
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
+
+# Changes to blueprints / gameplay mechanics
+
+I made a few changes to player movement. I wanted the game and map to feel faster and more 'run-n-gun' rather than a traditional competitive fps. I made the following alterations to the dash and movement blueprints:
+
+* Changed dash to allow jumps midway through
+* Changed air control and friction, big bursts of speed!
+* Lowered dash velocity since it would be crazy without
+
+Dashes now give a burst of speed that is a bit easier to maintain, speeding up the movement overall and making dashing between sparce cover safer. I also changed air control to be much easier, both to help stop after a dash and also when landing from a jump pad to make it less predictable for enemies at the landing.
+
 ## Playtest Questionnaire
 
 The questionnaire I made splits the question into 3 categories - layout, objectives and themes. This helps me categorise feedback easily to know what parts of the map do and don't match my vision and what players enjoy. One of the theme question has intentionally wrong themes to test if its obvious the map is not too industrial or sci-fi.
