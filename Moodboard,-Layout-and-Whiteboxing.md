@@ -63,6 +63,7 @@ These questions were about exploration and understanding of the map: Did players
 
 <img src="https://github.com/user-attachments/assets/4bb054f3-8cc2-470c-91bb-0564c1c6b12e" />
 
+The layout questions purpose was to warn me about players getting stuck, lost or otherwise bored whilst traversing the level.
 
 ### Objective Questions
 
