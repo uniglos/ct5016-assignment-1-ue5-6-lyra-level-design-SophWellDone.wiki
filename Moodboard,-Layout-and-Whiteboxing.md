@@ -49,7 +49,13 @@ My room designs ended up being a little clasutraphobic, but as the map has alot 
 
 <img width="1521" height="854" alt="image" src="https://github.com/user-attachments/assets/b2449654-ba97-42ab-acda-d77d514ce7df" />
 
-Making A site was much more challenging than anticipated. The irregular angles and detailed but poorly scaled rooms in my current floor plan were too hard to whitebox in a reasonable amount of time, so i will focus mainly on using my node based layout and make a detailed 2D map afterwards using it and feedback.
+Making A site was much more challenging than anticipated. The irregular angles and detailed but poorly scaled rooms in my current floor plan were too hard to whitebox in a reasonable amount of time, so i will focus mainly on using my node based layout and make a detailed 2D map afterwards using it and feedback. However, I was still very happy with the white box. I managed to get the general shape I wanted, my only worry is that there may be too much cover as higlighted in red below
+
+
+<img alt="A cover" src="https://github.com/user-attachments/assets/f21cb62a-2f51-4dbf-9027-1ada76fbc68e" />
+
+
+
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
