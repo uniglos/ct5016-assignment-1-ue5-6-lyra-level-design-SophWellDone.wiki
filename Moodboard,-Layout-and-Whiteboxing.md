@@ -41,7 +41,7 @@ I enjoyed playing with inclines and stairs, creating arenas that are more exciti
 My final big change was splitting some routes into two. My first example of this is between Cavern and the Point A. This is to help keep movement flowing. If A was heavily defended, the only other option would be to go all the way back round and go through spacewalk. This takes a long time, so i decided to give the attackers from cavern a new route so they can push through two different corridors, giving them a chance to take the defenders by surprise without such a long reroute.
 
 # Week 4
-
+## Whiteboxing
 With a playtest coming up the week after, I needed to get started on my Unreal project as soon as possible. My first step was to import a texture version of my map to get the scale right before building rooms and trying to modify them later.
 <img alt="image" src="https://github.com/user-attachments/assets/f8258846-d4ed-4500-a95d-2e187fdd78aa" />
 
@@ -52,6 +52,12 @@ TODO - show off current A site, explain why angles are much more regular due to 
 The irregular angles and detailed but poorly scaled rooms meant i would focus mainly on using my node based layout and make a detailed 2D map afterwards
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
+
+## Playtest Questionnaire
+
+The questionnaire I made splits the question into 3 categories - layout, objectives and themes. This helps me categorise feedback easily to know what parts of the map do and don't match my vision and what players enjoy. One of the theme question has intentionally wrong themes to test if its obvious the map is not too industrial or sci-fi.
+
+<img alt="image" src="https://github.com/user-attachments/assets/4f0d21bb-9740-4898-b347-3eb1c52ce78f" />
 
 
 # Bibliography
