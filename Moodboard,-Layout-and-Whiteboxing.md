@@ -57,6 +57,13 @@ The irregular angles and detailed but poorly scaled rooms meant i would focus ma
 
 The questionnaire I made splits the question into 3 categories - layout, objectives and themes. This helps me categorise feedback easily to know what parts of the map do and don't match my vision and what players enjoy. One of the theme question has intentionally wrong themes to test if its obvious the map is not too industrial or sci-fi.
 
+### Layout Questions
+
+These questions were about exploration and understanding of the map: Did players travel to the further reaches from their spawn? Did they use jump pads to get their quickly?
+
+<img src="https://github.com/user-attachments/assets/4bb054f3-8cc2-470c-91bb-0564c1c6b12e" />
+
+
 ### Objective Questions
 
 I made sure to ask for both their team and opinion on attacking/defending seperately. This ensures the results match their expected difficulty based on proximity to the control point, as well as seeing if the points are too hard to attack/defend for any team in general.
