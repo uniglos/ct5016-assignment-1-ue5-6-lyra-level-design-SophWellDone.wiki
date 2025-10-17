@@ -63,6 +63,13 @@ The room between A and B is called cavern. I wanted this to be a big skylit cave
 
 <img alt="CavernRoutes" src="https://github.com/user-attachments/assets/fe2b1f12-ac42-4d2e-a23e-cb277e148bac" />
 
+# B site
+
+As B site is suspended over the ravine, now felt like a good time to quickly get the ravine working. I quickly modified one of Lyras damage pads to instantly kill over a large box collider and placed it in the ravine
+
+<img width="1879" height="677" alt="image" src="https://github.com/user-attachments/assets/2beee958-d477-4c85-ae4e-d7dd8ca98fe3" />
+
+
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
