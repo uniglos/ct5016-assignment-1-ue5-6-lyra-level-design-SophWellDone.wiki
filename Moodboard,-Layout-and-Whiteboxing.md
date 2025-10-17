@@ -78,6 +78,18 @@ I was very happy with this design, so all i wanted to do for the time being is a
 <img alt="image" src="https://github.com/user-attachments/assets/e9ea9dd4-7c9d-487d-94e3-bf63dcd4584d" />
 
 
+### 'Break room' B<->C
+<img width="1134" height="682" alt="image" src="https://github.com/user-attachments/assets/e1cdadbc-6fe7-41e8-b8b7-fb5df336d1e4" />
+
+
+This room, despite being called 'break room' in my plans quickly turned into more of a garage like area. I did this because the Cavern opposite is quite open and has lots of points to peak from, so having big garage doors made it easier to replicate this for the 'building' side of the ravine. By using a open truck-like vehicle, I managed to split this area to match the other side
+
+<img alt="image" src="https://github.com/user-attachments/assets/dcfedb98-c9e3-4490-8077-7aad9bf9a0da" />
+
+I went back to give the Cavern more cover since it felt too exposed in comparison to the building. More routes into each are still to be added once the last point and spawn is done, however, so i will clean this up later.
+
+
+
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
 
