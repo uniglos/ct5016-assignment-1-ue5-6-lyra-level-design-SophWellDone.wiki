@@ -92,9 +92,15 @@ I went back to give the Cavern more cover since it felt too exposed in compariso
 
 To start C, I cloned the general layout of A. To connect it to the depot building from before, I used a walkway / catwalk style connector. One accidental but useful feature is, due to the slope being quite steep, people cant stand in C and snipe from the high ground all the way into B.
 
-<img alt="image" src="https://github.com/user-attachments/assets/b8a358b8-f8ca-41bc-bd67-04e5ad7add22" />
+<img alt="image" src="https://github.com/user-attachments/assets/f268a236-56a2-4ed8-84b2-5995c1fc15c7" />
 
 The interior is meant to be similar to A but with a more 'storage' theme - boxes are haphazardly scattered acaross the area, along with some walls to provide more solid cover.
+
+### C -> Deposit launch pad
+
+<img width="1121" height="499" alt="image" src="https://github.com/user-attachments/assets/db76c824-d6a1-44b4-bc94-21f67c69ebca" />
+
+last thing i got done for the playtest :(
 
 
 
