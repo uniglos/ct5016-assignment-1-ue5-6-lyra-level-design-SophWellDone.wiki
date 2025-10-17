@@ -106,6 +106,12 @@ last thing i got done for the playtest :(
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
+### Final playtest state
+<img alt="image" src="https://github.com/user-attachments/assets/f6ed252a-1f1b-4621-ad7a-9bec817a340a" />
+
+
+Both happy and unhappy - the bits with detail are great, but key elements such as team based spawning and the second jump pad are absent
+
 
 ## Changes to blueprints / gameplay mechanics
 
