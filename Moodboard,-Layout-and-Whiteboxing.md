@@ -67,8 +67,11 @@ The room between A and B is called cavern. I wanted this to be a big skylit cave
 
 As B site is suspended over the ravine, now felt like a good time to quickly get the ravine working. I quickly modified one of Lyras damage pads to instantly kill over a large box collider and placed it in the ravine
 
-<img width="1879" height="677" alt="image" src="https://github.com/user-attachments/assets/2beee958-d477-4c85-ae4e-d7dd8ca98fe3" />
+<img  alt="image" src="https://github.com/user-attachments/assets/2beee958-d477-4c85-ae4e-d7dd8ca98fe3" />
 
+I then had the idea for a dual bridge system, with minecarts full of crystals along tracks being the main cover. I got started on making a symmetrical point
+
+<img alt="image" src="https://github.com/user-attachments/assets/ff35d11f-0005-471c-abb9-773812fd1ca4" />
 
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
