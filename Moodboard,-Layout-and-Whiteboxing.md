@@ -94,6 +94,8 @@ To start C, I cloned the general layout of A. To connect it to the depot buildin
 
 <img alt="image" src="https://github.com/user-attachments/assets/b8a358b8-f8ca-41bc-bd67-04e5ad7add22" />
 
+The interior is meant to be similar to A but with a more 'storage' theme - boxes are haphazardly scattered acaross the area, along with some walls to provide more solid cover.
+
 
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
