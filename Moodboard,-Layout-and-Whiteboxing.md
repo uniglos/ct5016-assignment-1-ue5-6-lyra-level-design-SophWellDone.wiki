@@ -88,14 +88,20 @@ This room, despite being called 'break room' in my plans quickly turned into mor
 
 I went back to give the Cavern more cover since it felt too exposed in comparison to the building. More routes into each are still to be added once the last point and spawn is done, however, so i will clean this up later.
 
+### C
+
+To start C, I cloned the general layout of A. To connect it to the depot building from before, I used a walkway / catwalk style connector. One accidental but useful feature is, due to the slope being quite steep, people cant stand in C and snipe from the high ground all the way into B.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b8a358b8-f8ca-41bc-bd67-04e5ad7add22" />
+
 
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
 
-# Changes to blueprints / gameplay mechanics
+## Changes to blueprints / gameplay mechanics
 
-I made a few changes to player movement. I wanted the game and map to feel faster and more 'run-n-gun' rather than a traditional competitive fps. I made the following alterations to the dash and movement blueprints:
+I made a few changes to player movement early on. I wanted the game and map to feel faster and more 'run-n-gun' rather than a traditional competitive fps. I made the following alterations to the dash and movement blueprints:
 
 * Changed dash to allow jumps midway through
 * Changed air control and friction, big bursts of speed!
