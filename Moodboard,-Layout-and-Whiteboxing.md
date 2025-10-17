@@ -47,7 +47,7 @@ With a playtest coming up the week after, I needed to get started on my Unreal p
 
 My room designs ended up being a little clasutraphobic, but as the map has alot of empty unused space i could easily expand rooms whilst keeping the layout and scale i wanted to make the map feel easy to navigate.
 
-#A site 
+###A site 
 
 <img width="1521" height="854" alt="image" src="https://github.com/user-attachments/assets/b2449654-ba97-42ab-acda-d77d514ce7df" />
 
@@ -57,13 +57,13 @@ Making A site was much more challenging than anticipated. The irregular angles a
 
 <img alt="A cover" src="https://github.com/user-attachments/assets/f21cb62a-2f51-4dbf-9027-1ada76fbc68e" />
 
-# Cavern (A <-> B)
+### Cavern (A <-> B)
 The room between A and B is called cavern. I wanted this to be a big skylit cavern, using a central crystal to provide cover. The red-highlighted route between A and where blue teams jump pad lands is riskier to avoid constant attacks on A, whilst also stopping red team from camping the jump pad landing as easily.
 
 
 <img alt="CavernRoutes" src="https://github.com/user-attachments/assets/fe2b1f12-ac42-4d2e-a23e-cb277e148bac" />
 
-# B site
+### B site
 
 As B site is suspended over the ravine, now felt like a good time to quickly get the ravine working. I quickly modified one of Lyras damage pads to instantly kill over a large box collider and placed it in the ravine
 
