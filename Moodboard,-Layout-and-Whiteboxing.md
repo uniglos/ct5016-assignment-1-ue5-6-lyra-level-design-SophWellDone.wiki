@@ -69,10 +69,11 @@ As B site is suspended over the ravine, now felt like a good time to quickly get
 
 <img  alt="image" src="https://github.com/user-attachments/assets/2beee958-d477-4c85-ae4e-d7dd8ca98fe3" />
 
-I then had the idea for a dual bridge system, with minecarts full of crystals along tracks being the main cover. I got started on making a symmetrical point
+I then had the idea for a dual bridge system, with minecarts full of crystals along tracks being the main cover. I got started on making a symmetrical point with this in mind
 
 <img alt="image" src="https://github.com/user-attachments/assets/ff35d11f-0005-471c-abb9-773812fd1ca4" />
 
+I was very happy with this design, so all i wanted to do for the time being is add some jump pads next to the stairs and the minecarts. I realised the tracks would go nowhere, so ended up creating small gaps where players could hide at the end of each track.
 
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
