@@ -75,6 +75,9 @@ I then had the idea for a dual bridge system, with minecarts full of crystals al
 
 I was very happy with this design, so all i wanted to do for the time being is add some jump pads next to the stairs and the minecarts. I realised the tracks would go nowhere, so ended up creating small gaps where players could hide at the end of each track.
 
+<img alt="image" src="https://github.com/user-attachments/assets/e9ea9dd4-7c9d-487d-94e3-bf63dcd4584d" />
+
+
 (when getting onto jumpads, talk about risk assesment and the risk/reward of rushing in being quicker but potentially riskier as it gives away position and its hard to see where your going! reference: Gamedevs.org. (2000).
 
 
