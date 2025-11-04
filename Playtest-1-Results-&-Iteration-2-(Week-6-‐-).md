@@ -42,11 +42,15 @@ Question 12 helped me find out the most memorable feelings about the map. Fun an
 Question 13 was met with general positive notes which was nice, but the water/lava suggestion stood out as something i already want to do so ill add that to the stretch goals list!
 
 ## Playtest 2 goals
-I want to focus on the most common feedback and work on it as soon as possible to get it ready for playtest 2
+I want to focus on the most common feedback and work on it as soon as possible to get it ready for playtest 2. The very first thing will be adding completely absent parts of the map
+
+
+* Add the alternative routes from my layout plan, including a second launch pad.
+* Protect the out of bounds area by making more solid terrain.
+
+By this point, the layout of the level is done so it will be easier create detailed terrain without having to remove some of it for building new parts of the map. The next most important goals:
 
 * Add weapon pickups
-* Add the alternative routes, including a second launch pad
-* Protect the out of bounds area by making more solid terrain.
 * Team based spawning enabled, with spawn protection
 * The design of C is popular and loved but might need a bit more cover
 * Move capture points further from the spawns
