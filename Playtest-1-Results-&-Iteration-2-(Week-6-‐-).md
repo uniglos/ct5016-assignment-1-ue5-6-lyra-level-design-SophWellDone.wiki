@@ -71,7 +71,7 @@ The first thing to do is to move the spawns, as this is a big change and I want 
 
 The diagram above shows my plan for this. I can move them perpendicular to the ravine without modifying much of the map.
 
-<img width="1691" height="1207" alt="image" src="https://github.com/user-attachments/assets/d8cc004d-9ba8-4c72-ada9-ec51023416cc" />
+<img width="1691" height="1207" alt="image" src="https://github.com/user-attachments/assets/3fa99b22-6750-4523-b975-8670cb6e4984" />
 
 I moved the red spawn back. I also created an alternate route that leads directly to the back sniper area incase one of the two exits of spawn is being camped.
 
