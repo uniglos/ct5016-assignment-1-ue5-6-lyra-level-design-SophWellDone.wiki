@@ -1,29 +1,61 @@
-#Week 6
+# Week 6
 ## Playtest 1 results
 <img alt="image" src="https://github.com/user-attachments/assets/ef9a397f-e96d-4e38-b741-c8ffdd6bb2fd" />
 
-people like time to get into fight on average, little walking time goood
+Question 1 asked players whether they used the jump pads, the main gimmick of my level. The vast majority did atleast once, split around  50/50 between people who used them regularly and infrequently. This may be skewed from the second jump pad being missing from one side, which is really important to test in the next playtest.
 
 <img alt="image" src="https://github.com/user-attachments/assets/40de9bb7-839c-40f1-a15d-019995e01313" />
 
-hard to quantify specifically but its mostly considered short but fun
+Question 2 results show that its hard to quantify the time from spawn to fight specifically but its mostly considered 'good', where its short but fun 
 
 <img width="881" height="474" alt="image" src="https://github.com/user-attachments/assets/e9e417a7-45db-443b-9a1d-78b1939a444e" />
 
-lots of qualitative feedback is useful!
+Question 3 gave lots of qualitative feedback which i found very useful! Individual results listed below:
 
 <img width="532" height="819" alt="image" src="https://github.com/user-attachments/assets/f199607b-296b-4369-b221-6d794e83e191" />
 
-some specific patterns. one thing i definetly need to focus on is weapon spawns! people liked the jump pads which is great - i just need to add more ways across. people picked up on the lack of alternative routes which were missing from the playtest.
+By skimming through I picked up on a few patterns. One thing I definetly need to focus on is weapon spawns as they were completely absent from the demo. People liked the jump pads which is great and a common theme in lots of the written feedback - I just need to add the second one and the other routes I planned for alternative ways across the ravine.
 
 <img width="858" height="581" alt="image" src="https://github.com/user-attachments/assets/f1dbcbea-eaff-45e3-8c02-12c673bcb2e8" />
 
+Attacking seems pretty balanced in opinions for each capture point, but C is a little too defender sided and B is a bit too open, which makes sense considering the lack of cover and several entries. This question may be a little confusing as I never got team based spawning done even though I planned for that
+
+<img alt="image" src="https://github.com/user-attachments/assets/9a3cbdc8-5581-47d7-af52-ec744cc981d8" />
+
+The overall fairness rating for question 9 matches the above opinions - its a mostly fair map, it just needs some work with a few capture points.
+
+<img width="769" height="756" alt="image" src="https://github.com/user-attachments/assets/14155daa-c973-4439-b887-e7880dac95ae" />
+
+Question 10 was another qualitative question. The two capture points near each spawn are often regarded as unimportant, as everyone rushes to capture b.
+
+<img width="849" height="352" alt="image" src="https://github.com/user-attachments/assets/35fdd16c-451b-4071-8289-fa11d4bf8f78" />
+
+Question 11 was pretty successful. The fake themes, sci-fi and factory, were marked as disagree by most. Players could figure out it was meant to be a mineshaft, though I didn't do enough to convey the fantasy aspects
+
+<img width="1133" height="1011" alt="image" src="https://github.com/user-attachments/assets/71d0cf61-ebfa-478b-9791-c94e12ca25dd" />
+
+
+Question 12 helped me find out the most memorable feelings about the map. Fun and fast are the most common positive feedback, with a few saying 
+
+<img width="935" height="493" alt="image" src="https://github.com/user-attachments/assets/3d114555-6662-4b5e-910d-bb13ca259997" />
+
+Question 13 was met with general positive notes which was nice, but the water/lava suggestion stood out as something i already want to do so ill add that to the stretch goals list!
 
 ## Playtest 2 goals
 I want to focus on the most common feedback and work on it as soon as possible to get it ready for playtest 2
 
 * Add weapon pickups
 * Add the alternative routes, including a second launch pad
+* Protect the out of bounds area by making more solid terrain.
+* Team based spawning enabled, with spawn protection
+* The design of C is popular and loved but might need a bit more cover
+* Move capture points further from the spawns
 
+
+Some optional stretch goals would be:
+* Add the crystals both in the terrain and stored around capture points
+* Add water or even lava in the ravine
+* More fantasy decoration
+* Better signposting
 
 
