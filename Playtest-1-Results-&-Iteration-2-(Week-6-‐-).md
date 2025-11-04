@@ -44,16 +44,17 @@ Question 13 was met with general positive notes which was nice, but the water/la
 ## Playtest 2 goals
 I want to focus on the most common feedback and work on it as soon as possible to get it ready for playtest 2. The very first thing will be adding completely absent parts of the map
 
-
+* Move capture points further from the spawns
 * Add the alternative routes from my layout plan, including a second launch pad.
 * Protect the out of bounds area by making more solid terrain.
 
 By this point, the layout of the level is done so it will be easier create detailed terrain without having to remove some of it for building new parts of the map. The next most important goals:
 
+
 * Add weapon pickups
 * Team based spawning enabled, with spawn protection
 * The design of C is popular and loved but might need a bit more cover
-* Move capture points further from the spawns
+
 
 
 Some optional stretch goals would be:
@@ -62,4 +63,11 @@ Some optional stretch goals would be:
 * More fantasy decoration
 * Better signposting
 
+## Modifying layout
+
+The first thing to do is to move the spawns, as this is a big change and I want to do it now to avoid it breaking other corridors in the level. The easiest way to do this is to move the spawns themselves, as they are only connected to one capture point and use a jump pad to get to the other side that i can simply modify the trajectory for.
+
+<img width="2022" height="976" alt="image" src="https://github.com/user-attachments/assets/9548edfd-9daa-4f7a-a9a9-9b579b4dfa92" />
+
+The diagram above shows my plan for this. I can move them perpendicular to the ravine without modifying much of the map.
 
