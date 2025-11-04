@@ -65,7 +65,11 @@ Some optional stretch goals would be:
 
 ## Modifying layout
 
+
+
 The first thing to do is to move the spawns, as this is a big change and I want to do it now to avoid it breaking other corridors in the level. The easiest way to do this is to move the spawns themselves, as they are only connected to one capture point and use a jump pad to get to the other side that i can simply modify the trajectory for.
+
+## Red Spawn Changes
 
 <img width="2022" height="976" alt="image" src="https://github.com/user-attachments/assets/9548edfd-9daa-4f7a-a9a9-9b579b4dfa92" />
 
@@ -74,5 +78,15 @@ The diagram above shows my plan for this. I can move them perpendicular to the r
 <img width="1691" height="1207" alt="image" src="https://github.com/user-attachments/assets/3fa99b22-6750-4523-b975-8670cb6e4984" />
 
 I moved the red spawn back. I also created an alternate route that leads directly to the back sniper area incase one of the two exits of spawn is being camped.
+
+## Blue Spawn Changes
+For the blue spawn, all i needed to do was mirror the changes above. I gave them a bit more cover on the way out of spawn for spawn protection whilst making the corridor longer
+
+<img width="1662" height="1207" alt="image" src="https://github.com/user-attachments/assets/d120eb4a-1bfe-449b-8f7d-393524d70241" />
+
+I also shortened one of the walls, making a one way route out of spawn for people going to the capture point (top right of diagram)
+<img width="1592" height="1071" alt="image" src="https://github.com/user-attachments/assets/9d0f6206-baed-4e2e-ae53-fec2c1f24828" />
+
+
 
 
