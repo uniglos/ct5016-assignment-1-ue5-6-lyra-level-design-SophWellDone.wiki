@@ -82,10 +82,22 @@ I moved the red spawn back. I also created an alternate route that leads directl
 ## Blue Spawn Changes
 For the blue spawn, all i needed to do was mirror the changes above. I gave them a bit more cover on the way out of spawn for spawn protection whilst making the corridor longer
 
-<img width="1662" height="1207" alt="image" src="https://github.com/user-attachments/assets/d120eb4a-1bfe-449b-8f7d-393524d70241" />
+<img alt="image" src="https://github.com/user-attachments/assets/d120eb4a-1bfe-449b-8f7d-393524d70241" />
 
 I also shortened one of the walls, making a one way route out of spawn for people going to the capture point (top right of diagram)
-<img width="1592" height="1071" alt="image" src="https://github.com/user-attachments/assets/9d0f6206-baed-4e2e-ae53-fec2c1f24828" />
+<img alt="image" src="https://github.com/user-attachments/assets/9d0f6206-baed-4e2e-ae53-fec2c1f24828" />
+
+## Blue spawn -> Behind B launchpad
+
+It was time to finally mirror the launch pads to make the sides fair! I went with a similar approach - a pad just a short walk from the spawn room that launches players over to the opposite combat arena. It uses a similar funnel landing, where smooth walls guide players momentum towards the door to avoid time walking down a giant, boring corridor.
+
+<img alt="ScreenShot00000" src="https://github.com/user-attachments/assets/fed8513a-ccc8-4608-8994-5908e4d525eb" />
+
+Here is where the 'funnel' that catches launchpad players enters the main combat arena. While it does land them behind the cover of the central setpiece in the room, it could lead to camping and I will make sure to ask players how fair or unfair they felt the jumppads made attacking capture points.
+
+<img width="1404" height="862" alt="ScreenShot00001" src="https://github.com/user-attachments/assets/44f404dd-ef8d-4920-be5a-339af7ac4dbd" />
+
+
 
 
 
