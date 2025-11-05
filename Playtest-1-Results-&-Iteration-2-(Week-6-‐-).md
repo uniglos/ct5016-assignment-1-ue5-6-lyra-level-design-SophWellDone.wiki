@@ -116,12 +116,18 @@ Another change i made was to the launcher blueprint. I redid the logic for calcu
 
 
 # **TO-DO **
-## Crystal idea
+## TODO: Crystal idea
 
 I had an idea to help navigation through the map whilst making the second jump pads. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
 
+# TODO: Blueprint changes
 
-# Questionnaire questions
+* Grenade damage slightly changed
+* Dashes are locked horizontally as mentioned before
+* Launch pads completely override motion to avoid players getting to unintended areas
+
+
+# TODO: Questionnaire questions
 
 - did jump pad landings feel fair?
 - did crystal colour/shape help navigation?
