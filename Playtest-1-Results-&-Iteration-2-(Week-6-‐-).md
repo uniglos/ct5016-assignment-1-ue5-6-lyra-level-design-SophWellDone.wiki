@@ -109,6 +109,13 @@ The new one doesnt launch as far, only going to a new room half way between B an
 
 This gives both teams a third exit from spawn, stopping the exits from spawn becoming a choke point and discouraging spawncamping.
 
+Another change i made was to the launcher blueprint. I redid the logic for calcuating the launch velocity so it ignores player rotation and instead uses the launch pads rotation and target variables. The reason i did this was to stop players entering launch pads at an angle and using them to enter parts of the map in unintended ways or even breaking out of the map!
+
+<img alt="image" src="https://github.com/user-attachments/assets/2df35f2f-459d-4fdc-99f3-d44b520cea8a" />
+
+
+
+# **TO-DO **
 ## Crystal idea
 
 I had an idea to help navigation through the map whilst making the second jump pads. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
