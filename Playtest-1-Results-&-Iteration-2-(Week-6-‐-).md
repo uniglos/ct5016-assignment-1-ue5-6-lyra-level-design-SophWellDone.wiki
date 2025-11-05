@@ -95,7 +95,21 @@ It was time to finally mirror the launch pads to make the sides fair! I went wit
 
 Here is where the 'funnel' that catches launchpad players enters the main combat arena. While it does land them behind the cover of the central setpiece in the room, it could lead to camping and I will make sure to ask players how fair or unfair they felt the jumppads made attacking capture points.
 
-<img width="1404" height="862" alt="ScreenShot00001" src="https://github.com/user-attachments/assets/44f404dd-ef8d-4920-be5a-339af7ac4dbd" />
+<img alt="ScreenShot00001" src="https://github.com/user-attachments/assets/44f404dd-ef8d-4920-be5a-339af7ac4dbd" />
+
+## New jumpads
+
+One thing that was in my node-based design, as well as recommended by several people in my feedback from playtest 1, was additional jumppads. For each team, two jumpads launch players from each spawn. The current ones lead players to the opposite combat arena, whilst the new ones will lead to a sniper tower area connected to the closer combat arena. 
+
+<img width="1404" height="862" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/abfcef50-a5b8-421c-b50f-69390aaf99e5" />
+
+This is my plan for the red sides jump pads. The pads are neatly split into two corridors to show the branching paths. The right one is the current jump pad that helps players who love to flank and attack, launching them straight into enemy lines at the opposite combat arena. 
+
+The new one doesnt launch as far, only going to a new room half way between B and the spawn. From here, there will be a sniper tower looking down upon B and a new route into the closer combat arena. This is helpful for getting a height advantage over B defenders, or pincering any attackers at the nearby point by following their path from B.
+
+This gives both teams a third exit from spawn, stopping the exits from spawn becoming a choke point and discouraging spawncamping.
+
+
 
 
 
