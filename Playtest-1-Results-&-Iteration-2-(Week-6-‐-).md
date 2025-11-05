@@ -109,6 +109,15 @@ The new one doesnt launch as far, only going to a new room half way between B an
 
 This gives both teams a third exit from spawn, stopping the exits from spawn becoming a choke point and discouraging spawncamping.
 
+## Crystal idea
+
+I had an idea to help navigation through the map whilst making the second jump pads. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
+
+
+# Questionnaire questions
+
+- did jump pad landings feel fair?
+- did crystal colour/shape help navigation?
 
 
 
