@@ -101,6 +101,8 @@ Here is where the 'funnel' that catches launchpad players enters the main combat
 
 One thing that was in my node-based design, as well as recommended by several people in my feedback from playtest 1, was additional jumppads. For each team, two jumpads launch players from each spawn. The current ones lead players to the opposite combat arena, whilst the new ones will lead to a sniper tower area connected to the closer combat arena. 
 
+### Red jumppad landing
+
 <img width="1404" height="862" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/abfcef50-a5b8-421c-b50f-69390aaf99e5" />
 
 This is my plan for the red sides jump pads. The pads are neatly split into two corridors to show the branching paths. The right one is the current jump pad that helps players who love to flank and attack, launching them straight into enemy lines at the opposite combat arena. 
@@ -109,9 +111,18 @@ The new one doesnt launch as far, only going to a new room half way between B an
 
 This gives both teams a third exit from spawn, stopping the exits from spawn becoming a choke point and discouraging spawncamping.
 
-Another change i made was to the launcher blueprint. I redid the logic for calcuating the launch velocity so it ignores player rotation and instead uses the launch pads rotation and target variables. The reason i did this was to stop players entering launch pads at an angle and using them to enter parts of the map in unintended ways or even breaking out of the map!
+Another change i made was to the launcher blueprint. I redid the logic for calcuating the launch velocity so it ignores player rotation and instead uses the launch pads rotation and target variables. The reason i did this was to stop players entering launch pads at an angle and using them to enter parts of the map in unintended ways or even breaking out of the map entirely!
 
 <img alt="image" src="https://github.com/user-attachments/assets/2df35f2f-459d-4fdc-99f3-d44b520cea8a" />
+
+This is the new blueprint. The overlapping pawn is the player, and is no longer connected to the final result.
+
+## Red sniper tower
+
+<img alt="ScreenShot00005" src="https://github.com/user-attachments/assets/831c8b9d-6294-4df5-8742-b6b2d03cc63f" />
+<img alt="ScreenShot00004" src="https://github.com/user-attachments/assets/c9c388a4-2ca6-4975-8981-2c5585a08da0" />
+
+This is the new area the shorter jump pad takes players. I decided to give the entrance to the arena area a frame to make it easy to spot before using the jump pad. Whilst i havent built the walls around it yet, ill likely leave the sniper tower open as it is to make it a high risk high reward area to peek from.
 
 
 
