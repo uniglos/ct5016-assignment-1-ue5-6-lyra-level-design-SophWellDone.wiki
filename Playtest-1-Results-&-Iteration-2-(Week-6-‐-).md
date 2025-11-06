@@ -117,7 +117,7 @@ Another change i made was to the launcher blueprint. I redid the logic for calcu
 
 This is the new blueprint. The overlapping pawn is the player, and is no longer connected to the final result.
 
-## Red sniper tower
+### Red sniper tower
 
 <img alt="ScreenShot00005" src="https://github.com/user-attachments/assets/831c8b9d-6294-4df5-8742-b6b2d03cc63f" />
 <img alt="ScreenShot00004" src="https://github.com/user-attachments/assets/c9c388a4-2ca6-4975-8981-2c5585a08da0" />
