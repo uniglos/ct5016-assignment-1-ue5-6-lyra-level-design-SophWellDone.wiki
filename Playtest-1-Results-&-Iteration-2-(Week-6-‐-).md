@@ -133,10 +133,23 @@ This is the new area the shorter jump pad takes players. I decided to give the e
 
 I had an idea to help navigation through the map whilst making the second jump pads. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
 
+# Week 7
+
+## Water Changes
+I wanted to try experimenting with the river system after being shown it in lecture. I decided to use 3 rivers to create a believable flow of water through the ravine. The spline system it uses worked perfectly as i could centre points in the ravine and just adjust the height, width and curves of points until they matched my ravine.
+
+<img alt="image" src="https://github.com/user-attachments/assets/fb54eee8-eae7-4924-816a-aeef18f281e3" />
+
+I played with the colours the material uses to get a deep magenta hue in the water. I would use this in turn with crystal idea from week 6 to give the central point a unique look - big magenta crystals in the ravine that are leeching energy into the water.
+
+<img alt="ScreenShot00007" src="https://github.com/user-attachments/assets/a31b294f-752b-4ab5-9ad9-61d511a64660" />
+
 
 ## TODO: Other detail changes
 
-I made boxes static meshes for effeciency, also creating inset variants for a bit of variety in the map
+Throughout this stage of production I made many meshes static for effeciency.
+
+On example is the boxes, which also inspired me to create inset variants for a bit of variety in the map.
 <img alt="image" src="https://github.com/user-attachments/assets/d2faac06-5a55-45b8-a27e-2bad1e97ec87" />
 <img alt="ScreenShot00006" src="https://github.com/user-attachments/assets/6bb40874-3313-4335-b345-4702680bcb88" />
 
