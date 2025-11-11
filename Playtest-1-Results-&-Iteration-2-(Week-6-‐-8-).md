@@ -8,15 +8,15 @@ Question 1 asked players whether they used the jump pads, the main gimmick of my
 
 Question 2 results show that its hard to quantify the time from spawn to fight specifically but its mostly considered 'good', where its short but fun 
 
-<img width="881" height="474" alt="image" src="https://github.com/user-attachments/assets/e9e417a7-45db-443b-9a1d-78b1939a444e" />
+<img alt="image" src="https://github.com/user-attachments/assets/e9e417a7-45db-443b-9a1d-78b1939a444e" />
 
 Question 3 gave lots of qualitative feedback which i found very useful! Individual results listed below:
 
-<img width="532" height="819" alt="image" src="https://github.com/user-attachments/assets/f199607b-296b-4369-b221-6d794e83e191" />
+<img alt="image" src="https://github.com/user-attachments/assets/f199607b-296b-4369-b221-6d794e83e191" />
 
 By skimming through I picked up on a few patterns. One thing I definetly need to focus on is weapon spawns as they were completely absent from the demo. People liked the jump pads which is great and a common theme in lots of the written feedback - I just need to add the second one and the other routes I planned for alternative ways across the ravine.
 
-<img width="858" height="581" alt="image" src="https://github.com/user-attachments/assets/f1dbcbea-eaff-45e3-8c02-12c673bcb2e8" />
+<img alt="image" src="https://github.com/user-attachments/assets/f1dbcbea-eaff-45e3-8c02-12c673bcb2e8" />
 
 Attacking seems pretty balanced in opinions for each capture point, but C is a little too defender sided and B is a bit too open, which makes sense considering the lack of cover and several entries. This question may be a little confusing as I never got team based spawning done even though I planned for that
 
@@ -24,20 +24,20 @@ Attacking seems pretty balanced in opinions for each capture point, but C is a l
 
 The overall fairness rating for question 9 matches the above opinions - its a mostly fair map, it just needs some work with a few capture points.
 
-<img width="769" height="756" alt="image" src="https://github.com/user-attachments/assets/14155daa-c973-4439-b887-e7880dac95ae" />
+<img alt="image" src="https://github.com/user-attachments/assets/14155daa-c973-4439-b887-e7880dac95ae" />
 
 Question 10 was another qualitative question. The two capture points near each spawn are often regarded as unimportant, as everyone rushes to capture b.
 
-<img width="849" height="352" alt="image" src="https://github.com/user-attachments/assets/35fdd16c-451b-4071-8289-fa11d4bf8f78" />
+<img alt="image" src="https://github.com/user-attachments/assets/35fdd16c-451b-4071-8289-fa11d4bf8f78" />
 
 Question 11 was pretty successful. The fake themes, sci-fi and factory, were marked as disagree by most. Players could figure out it was meant to be a mineshaft, though I didn't do enough to convey the fantasy aspects
 
-<img width="1133" height="1011" alt="image" src="https://github.com/user-attachments/assets/71d0cf61-ebfa-478b-9791-c94e12ca25dd" />
+<img alt="image" src="https://github.com/user-attachments/assets/71d0cf61-ebfa-478b-9791-c94e12ca25dd" />
 
 
 Question 12 helped me find out the most memorable feelings about the map. Fun and fast are the most common positive feedback, with a few saying 
 
-<img width="935" height="493" alt="image" src="https://github.com/user-attachments/assets/3d114555-6662-4b5e-910d-bb13ca259997" />
+<img alt="image" src="https://github.com/user-attachments/assets/3d114555-6662-4b5e-910d-bb13ca259997" />
 
 Question 13 was met with general positive notes which was nice, but the water/lava suggestion stood out as something i already want to do so ill add that to the stretch goals list!
 
@@ -71,11 +71,11 @@ The first thing to do is to move the spawns, as this is a big change and I want 
 
 ## Red Spawn Changes
 
-<img width="2022" height="976" alt="image" src="https://github.com/user-attachments/assets/9548edfd-9daa-4f7a-a9a9-9b579b4dfa92" />
+<img alt="image" src="https://github.com/user-attachments/assets/9548edfd-9daa-4f7a-a9a9-9b579b4dfa92" />
 
 The diagram above shows my plan for this. I can move them perpendicular to the ravine without modifying much of the map.
 
-<img width="1691" height="1207" alt="image" src="https://github.com/user-attachments/assets/3fa99b22-6750-4523-b975-8670cb6e4984" />
+<img alt="image" src="https://github.com/user-attachments/assets/3fa99b22-6750-4523-b975-8670cb6e4984" />
 
 I moved the red spawn back. I also created an alternate route that leads directly to the back sniper area incase one of the two exits of spawn is being camped.
 
@@ -101,7 +101,7 @@ Here is where the 'funnel' that catches launchpad players enters the main combat
 
 One thing that was in my node-based design, as well as recommended by several people in my feedback from playtest 1, was additional jumppads. For each team, two jump pads launch players from each spawn. The current ones lead players to the opposite combat arena, whilst the new ones will lead to a sniper tower area connected to the closer combat arena. 
 
-<img width="1404" height="862" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/abfcef50-a5b8-421c-b50f-69390aaf99e5" />
+<img alt="ScreenShot00002" src="https://github.com/user-attachments/assets/abfcef50-a5b8-421c-b50f-69390aaf99e5" />
 
 This is my plan for the red sides jump pads. The pads are neatly split into two corridors to show the branching paths. The right one is the current jump pad that helps players who love to flank and attack, launching them straight into enemy lines at the opposite combat arena. 
 
@@ -143,7 +143,7 @@ I started giving blue their jump pad in a similar way, using the split corridor 
 
 Blue also needed a sniper tower. I noticed I could position the jump pad to launch into the river, which gave me an idea to make the tower a giant crystal or geode like I planned to add in the river! I started a white box version of this using simple boxes and the platform static mesh i used for the opposite point
 
-<img width="2742" height="1222" alt="blue_snipey" src="https://github.com/user-attachments/assets/d07f34bf-a984-4127-93aa-9f1805e8265a" />
+<img  alt="blue_snipey" src="https://github.com/user-attachments/assets/d07f34bf-a984-4127-93aa-9f1805e8265a" />
 
 
 ## Water Changes
