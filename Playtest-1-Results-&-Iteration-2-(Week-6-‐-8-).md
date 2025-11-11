@@ -125,13 +125,8 @@ This is the new blueprint. The overlapping pawn is the player, and is no longer 
 This is the new area the shorter jump pad takes players. I decided to give the entrance to the arena area a frame to make it easy to spot before using the jump pad. Whilst i havent built the walls around it yet, ill likely leave the sniper tower open as it is to make it a high risk high reward area to peek from.
 
 
-
 # **TO-DO **
 
-
-## TODO: Crystal idea
-
-I had an idea to help navigation through the map whilst making the second jump pads. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
 
 # Week 7
 
@@ -144,8 +139,17 @@ I played with the colours the material uses to get a deep magenta hue in the wat
 
 <img alt="ScreenShot00007" src="https://github.com/user-attachments/assets/a31b294f-752b-4ab5-9ad9-61d511a64660" />
 
+Finally I changed the smaller river branches on both sides. I did this for two reasons: Make the river wide enough to catch any players who fall in, whilst giving them unique shapes to help keep the visual asymmetry that helps players learn the level.
 
 ## TODO: Other detail changes
+
+### TODO: Crystal idea
+
+I had an idea to help navigation through the map whilst making the second jump pads earlier. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
+
+
+### Static Meshes
+
 
 Throughout this stage of production I made many meshes static for effeciency.
 
