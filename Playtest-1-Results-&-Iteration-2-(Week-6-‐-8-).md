@@ -97,11 +97,9 @@ Here is where the 'funnel' that catches launchpad players enters the main combat
 
 <img alt="ScreenShot00001" src="https://github.com/user-attachments/assets/44f404dd-ef8d-4920-be5a-339af7ac4dbd" />
 
-## New jumpads
+## Red Teams Second Jump Pad
 
-One thing that was in my node-based design, as well as recommended by several people in my feedback from playtest 1, was additional jumppads. For each team, two jumpads launch players from each spawn. The current ones lead players to the opposite combat arena, whilst the new ones will lead to a sniper tower area connected to the closer combat arena. 
-
-### Red jumppad landing
+One thing that was in my node-based design, as well as recommended by several people in my feedback from playtest 1, was additional jumppads. For each team, two jump pads launch players from each spawn. The current ones lead players to the opposite combat arena, whilst the new ones will lead to a sniper tower area connected to the closer combat arena. 
 
 <img width="1404" height="862" alt="ScreenShot00002" src="https://github.com/user-attachments/assets/abfcef50-a5b8-421c-b50f-69390aaf99e5" />
 
@@ -130,6 +128,11 @@ This is the new area the shorter jump pad takes players. I decided to give the e
 
 # Week 7
 
+## Blue Teams Second Jump Pad
+I started giving blue their jump pad in a similar way, using the split corridor to show the branching choice like in reds
+
+<img alt="blue_launchpads_explained" src="https://github.com/user-attachments/assets/4c6e8672-4a57-4708-8a9d-9c6284d99d37" />
+
 ## Water Changes
 I wanted to try experimenting with the river system after being shown it in lecture. I decided to use 3 rivers to create a believable flow of water through the ravine. The spline system it uses worked perfectly as i could centre points in the ravine and just adjust the height, width and curves of points until they matched my ravine.
 
@@ -141,11 +144,16 @@ I played with the colours the material uses to get a deep magenta hue in the wat
 
 Finally I changed the smaller river branches on both sides. I did this for two reasons: Make the river wide enough to catch any players who fall in, whilst giving them unique shapes to help keep the visual asymmetry that helps players learn the level.
 
+<img alt="river_branch_shape_change (1)" src="https://github.com/user-attachments/assets/f86bd102-3097-412d-9e44-c431c85b6861" />
+<img alt="river_branch_shape_change (2)" src="https://github.com/user-attachments/assets/30dc5e3a-ff46-455c-8d77-4e5c62bf59a4" />
+
 ## TODO: Other detail changes
 
 ### TODO: Crystal idea
 
-I had an idea to help navigation through the map whilst making the second jump pads earlier. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
+I had an idea to help navigation through the map whilst making the second jump pads earlier. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystal
+<img width="2742" height="1222" alt="river_branch_shape_change (2)" src="https://github.com/user-attachments/assets/5702ecbe-267b-47e5-b33b-36d62f2403db" />
+s or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
 
 
 ### Static Meshes
