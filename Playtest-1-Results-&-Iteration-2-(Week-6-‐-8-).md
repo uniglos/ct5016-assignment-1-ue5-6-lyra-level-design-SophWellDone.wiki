@@ -122,6 +122,12 @@ This is the new blueprint. The overlapping pawn is the player, and is no longer 
 
 This is the new area the shorter jump pad takes players. I decided to give the entrance to the arena area a frame to make it easy to spot before using the jump pad. Whilst i havent built the walls around it yet, ill likely leave the sniper tower open as it is to make it a high risk high reward area to peek from.
 
+### Concept: Crystal idea
+
+I had an idea to help navigation through the map. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystals or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals as signposts for each point would make the level more accessible / colourblind friendly and also help the build the lore around the map by matching the designs to each capture points in-world function (their purposes being a smaller mine for A, bigger mine at B, refinery at C)
+
+I would proceed to work on this once major issues with the level were fixed!
+
 
 # **TO-DO **
 
@@ -132,6 +138,13 @@ This is the new area the shorter jump pad takes players. I decided to give the e
 I started giving blue their jump pad in a similar way, using the split corridor to show the branching choice like in reds
 
 <img alt="blue_launchpads_explained" src="https://github.com/user-attachments/assets/4c6e8672-4a57-4708-8a9d-9c6284d99d37" />
+
+## Blue Sniper Tower
+
+Blue also needed a sniper tower. I noticed I could position the jump pad to launch into the river, which gave me an idea to make the tower a giant crystal or geode like I planned to add in the river! I started a white box version of this using simple boxes and the platform static mesh i used for the opposite point
+
+<img width="2742" height="1222" alt="blue_snipey" src="https://github.com/user-attachments/assets/d07f34bf-a984-4127-93aa-9f1805e8265a" />
+
 
 ## Water Changes
 I wanted to try experimenting with the river system after being shown it in lecture. I decided to use 3 rivers to create a believable flow of water through the ravine. The spline system it uses worked perfectly as i could centre points in the ravine and just adjust the height, width and curves of points until they matched my ravine.
@@ -149,11 +162,6 @@ Finally I changed the smaller river branches on both sides. I did this for two r
 
 ## TODO: Other detail changes
 
-### TODO: Crystal idea
-
-I had an idea to help navigation through the map whilst making the second jump pads earlier. Each capture point would have its own colour of emissive crystal, giving each capture point a unique glow. I could then place matching crystal
-<img width="2742" height="1222" alt="river_branch_shape_change (2)" src="https://github.com/user-attachments/assets/5702ecbe-267b-47e5-b33b-36d62f2403db" />
-s or similar coloured lights near each route to said capture point (area around jump pads, corridors etc). I believe this would help help players learning the map. I decided that by making unique types of crystals for each point would make this idea more accessible / colourblind friendly and also help the build the world around the map by matching the designs to each capture points in-world function (smaller mine for A, bigger mine at B, refinery at C)
 
 
 ### Static Meshes
