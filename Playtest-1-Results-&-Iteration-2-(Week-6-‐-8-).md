@@ -134,20 +134,8 @@ I would proceed to work on this once major issues with the level were fixed!
 
 # Week 7
 
-## Blue Teams Second Jump Pad
-I started giving blue their jump pad in a similar way, using the split corridor to show the branching choice like in reds
-
-<img alt="blue_launchpads_explained" src="https://github.com/user-attachments/assets/4c6e8672-4a57-4708-8a9d-9c6284d99d37" />
-
-## Blue Sniper Tower
-
-Blue also needed a sniper tower. I noticed I could position the jump pad to launch into the river, which gave me an idea to make the tower a giant crystal or geode like I planned to add in the river! I started a white box version of this using simple boxes and the platform static mesh i used for the opposite point
-
-<img  alt="blue_snipey" src="https://github.com/user-attachments/assets/d07f34bf-a984-4127-93aa-9f1805e8265a" />
-
-
 ## Water Changes
-I wanted to try experimenting with the river system after being shown it in lecture. I decided to use 3 rivers to create a believable flow of water through the ravine. The spline system it uses worked perfectly as i could centre points in the ravine and just adjust the height, width and curves of points until they matched my ravine.
+Before mirroring the jump pad changes for blue teams spawn, I wanted to try experimenting with the river system after being shown it in lecture. I decided to use 3 rivers to create a believable flow of water through the ravine. The spline system it uses worked perfectly as i could centre points in the ravine and just adjust the height, width and curves of points until they matched my ravine.
 
 <img alt="image" src="https://github.com/user-attachments/assets/fb54eee8-eae7-4924-816a-aeef18f281e3" />
 
@@ -159,6 +147,19 @@ Finally I changed the smaller river branches on both sides. I did this for two r
 
 <img alt="river_branch_shape_change (1)" src="https://github.com/user-attachments/assets/f86bd102-3097-412d-9e44-c431c85b6861" />
 <img alt="river_branch_shape_change (2)" src="https://github.com/user-attachments/assets/30dc5e3a-ff46-455c-8d77-4e5c62bf59a4" />
+
+
+## Blue Teams Second Jump Pad
+I started giving blue their jump pad in a similar way, using the split corridor to show the branching choice like in reds
+
+<img alt="blue_launchpads_explained" src="https://github.com/user-attachments/assets/4c6e8672-4a57-4708-8a9d-9c6284d99d37" />
+
+## Blue Sniper Tower
+
+Blue also needed a sniper tower. I noticed I could position the jump pad to launch into the river, which gave me an idea to make the tower a giant crystal or geode like I planned to add in the river! I started a white box version of this using simple boxes and the platform static mesh i used for the opposite point
+
+<img  alt="blue_snipey" src="https://github.com/user-attachments/assets/d07f34bf-a984-4127-93aa-9f1805e8265a" />
+
 
 ## TODO: Other detail changes
 
