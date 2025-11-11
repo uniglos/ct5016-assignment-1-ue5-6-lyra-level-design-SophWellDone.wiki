@@ -154,15 +154,28 @@ I started giving blue their jump pad in a similar way, using the split corridor 
 
 <img alt="blue_launchpads_explained" src="https://github.com/user-attachments/assets/4c6e8672-4a57-4708-8a9d-9c6284d99d37" />
 
-## Blue Sniper Tower
+## TODO: Blue Sniper Tower
 
 Blue also needed a sniper tower. I noticed I could position the jump pad to launch into the river, which gave me an idea to make the tower a giant crystal or geode like I planned to add in the river! I started a white box version of this using simple boxes and the platform static mesh i used for the opposite point
 
 <img alt="blue_snipey" src="https://github.com/user-attachments/assets/734c2095-6ee4-49c5-a0d4-f428d3d2970d" />
 
 
-## TODO: Other detail changes
+## Crystals
 
+As I wanted these crystals to be recognisable, I decided to make quick 3D models in 3ds max to give me more control over their shape vs. binary whiteboxing tools.
+
+I exported the minecart static mesh as a .fbx and imported it to help with scale
+<img alt="3dsmax_minecart_import" src="https://github.com/user-attachments/assets/f565377d-b2ca-4d66-a1eb-2c1390a5c503" />
+
+I started with the easiest crystals - the C or refinery site ones. I decided they will be a neatly cut hexagonal shape, which was quite simple to make using a 6 sided cylinder. I also used this with a slightly random array to create a tightly packed minecart. This could be used for cover around the capture point!
+
+<img alt="image" src="https://github.com/user-attachments/assets/6fe75bde-44bf-4351-9cba-46c4671cecf2" />
+
+It imported each mesh seperately, which was quite useful as i could choose whether to fill a minecart or not with crystals. 
+<img width="1404" height="862" alt="minecarts_in_engine" src="https://github.com/user-attachments/assets/4c36f2f6-0a50-4a3a-89bd-975f3ebbe5d7" />
+
+Since i resized the minecart to fit the crystals nicer this would be useful for keeping the level consistent in its design
 
 
 ### Static Meshes
