@@ -158,7 +158,7 @@ I started giving blue their jump pad in a similar way, using the split corridor 
 
 Blue also needed a sniper tower. I noticed I could position the jump pad to launch into the river, which gave me an idea to make the tower a giant crystal or geode like I planned to add in the river! I started a white box version of this using simple boxes and the platform static mesh i used for the opposite point
 
-<img  alt="blue_snipey" src="https://github.com/user-attachments/assets/d07f34bf-a984-4127-93aa-9f1805e8265a" />
+<img alt="blue_snipey" src="https://github.com/user-attachments/assets/734c2095-6ee4-49c5-a0d4-f428d3d2970d" />
 
 
 ## TODO: Other detail changes
