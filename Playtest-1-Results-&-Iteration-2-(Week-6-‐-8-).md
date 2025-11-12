@@ -201,9 +201,14 @@ This allowed me to create material instances which modified this colour whilst k
 
 <img alt="image" src="https://github.com/user-attachments/assets/54970b8c-ebc9-4d6c-a347-0c8f99c99582" />
 
-TODO: One thing i noticed when doing the river crystals was that they would appear invisible when submerged. I would have to go back and modify the transparency mode to fix this bug. 
+One thing i noticed when doing the river crystals was that they would appear invisible when submerged.
 
 <img alt="inviscrystalwater" src="https://github.com/user-attachments/assets/ed3e8214-1a6a-4ae8-9386-cb3f253b8293" />
+
+I ended up trying to make them opaque and the change was a net positive - it fixed the issue and made the point glow the right colour which was the effect i was going to do later with lighting anyway!
+
+<img width="1404" height="842" alt="opaque_crystal_change" src="https://github.com/user-attachments/assets/a8273769-dcfd-4105-a513-31d543463294" />
+
 
 
 ### Before and after
