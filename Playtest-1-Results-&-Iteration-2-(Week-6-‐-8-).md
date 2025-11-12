@@ -190,6 +190,15 @@ This allowed me to create material instances which modified this colour whilst k
 <img alt="image" src="https://github.com/user-attachments/assets/54970b8c-ebc9-4d6c-a347-0c8f99c99582" />
 
 
+### Before and after
+#### C (Refinery)
+<img alt="ScreenShot00010" src="https://github.com/user-attachments/assets/97d75202-7cad-4f24-bb6c-bd244a20d27c" />
+<img alt="ScreenShot00011" src="https://github.com/user-attachments/assets/a971fa75-7deb-4374-87cb-5b9e0b8a9b2c" />
+
+
+
+
+
 
 ### Static Meshes
 
