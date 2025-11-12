@@ -209,6 +209,11 @@ I ended up trying to make them opaque and the change was a net positive - it fix
 
 <img width="1404" height="842" alt="opaque_crystal_change" src="https://github.com/user-attachments/assets/a8273769-dcfd-4105-a513-31d543463294" />
 
+I also toned down the emission by using 0.2x the crystal colour parameter, giving the glow a little less brightness and revealing the crystals form a little better
+
+<img width="1410" height="844" alt="image" src="https://github.com/user-attachments/assets/017ad4bf-8b47-4954-ada7-cc852b83d900" />
+
+
 
 
 ### Before and after
