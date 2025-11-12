@@ -175,7 +175,20 @@ I started with the easiest crystals - the C or refinery site ones. I decided the
 It imported each mesh seperately, which was quite useful as i could choose whether to fill a minecart or not with crystals. 
 <img width="1404" height="862" alt="minecarts_in_engine" src="https://github.com/user-attachments/assets/4c36f2f6-0a50-4a3a-89bd-975f3ebbe5d7" />
 
-Since i resized the minecart to fit the crystals nicer this would be useful for keeping the level consistent in its design
+Since i resized the minecart to fit the crystals nicer this would be useful for keeping the level consistent in its design as i could just replace the old minecarts with this new mesh.
+
+### Materials
+
+For the crystals themselves, I made a base material that all crystals could instance. This was just a transparent material that was slightly emissive to make the crystals glow in the dark in dimly lit caverns. I could then make 3 instances of this for the three crystal types for each capture point. 
+
+I made the crystals colour a parameter, using it for the base colour and a copy of it (with .3x the alpha value) for the emission colour to stop it becoming too bright.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a217ec38-5c58-4d07-b4f8-75cd37cb8c0c" />
+
+This allowed me to create material instances which modified this colour whilst keeping all other values consistent
+
+<img alt="image" src="https://github.com/user-attachments/assets/54970b8c-ebc9-4d6c-a347-0c8f99c99582" />
+
 
 
 ### Static Meshes
