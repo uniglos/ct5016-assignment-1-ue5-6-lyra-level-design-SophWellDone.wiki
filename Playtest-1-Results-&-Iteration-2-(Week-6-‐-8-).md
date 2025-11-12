@@ -201,6 +201,10 @@ This allowed me to create material instances which modified this colour whilst k
 
 <img alt="image" src="https://github.com/user-attachments/assets/54970b8c-ebc9-4d6c-a347-0c8f99c99582" />
 
+TODO: One thing i noticed when doing the river crystals was that they would appear invisible when submerged. I would have to go back and modify the transparency mode to fix this bug. 
+
+<img alt="inviscrystalwater" src="https://github.com/user-attachments/assets/ed3e8214-1a6a-4ae8-9386-cb3f253b8293" />
+
 
 ### Before and after
 #### C (Refinery)
