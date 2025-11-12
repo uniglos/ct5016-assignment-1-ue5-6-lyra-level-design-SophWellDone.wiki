@@ -163,7 +163,9 @@ Blue also needed a sniper tower. I noticed I could position the jump pad to laun
 
 ## Crystals
 
-As I wanted these crystals to be recognisable, I decided to make quick 3D models in 3ds max to give me more control over their shape vs. binary whiteboxing tools.
+I decided it was time to do my crystal idea to ensure my capture points were interesting and memorable for the next playtest. I wanted these crystals to be recognisable, I decided to make quick 3D models in 3ds max to give me more control over their shape vs. binary whiteboxing tools.
+
+### Modelling
 
 I exported the minecart static mesh as a .fbx and imported it to help with scale
 <img alt="3dsmax_minecart_import" src="https://github.com/user-attachments/assets/f565377d-b2ca-4d66-a1eb-2c1390a5c503" />
@@ -176,6 +178,16 @@ It imported each mesh seperately, which was quite useful as i could choose wheth
 <img width="1404" height="862" alt="minecarts_in_engine" src="https://github.com/user-attachments/assets/4c36f2f6-0a50-4a3a-89bd-975f3ebbe5d7" />
 
 Since i resized the minecart to fit the crystals nicer this would be useful for keeping the level consistent in its design as i could just replace the old minecarts with this new mesh.
+
+The next crystal i did was the B site, or river, crystals. They are giant and rough compared to the other crystals, so i found a method of starting with a box and sculpting the crystal using boolean subtraction with others boxes, like below
+
+<img width="945" height="640" alt="image" src="https://github.com/user-attachments/assets/78e7c28f-fddc-4d3b-b532-3d45b07e93f1" />
+
+This is the minecart chunk, which peaks over the top of the minecart to show the scale of these crystals and, in a way, make B being so contested make more sense in the 'lore' of the level
+
+<img width="784" height="510" alt="image" src="https://github.com/user-attachments/assets/b9ae62ad-5602-4e33-8ce6-f04278ea8ee2" />
+
+
 
 ### Materials
 
