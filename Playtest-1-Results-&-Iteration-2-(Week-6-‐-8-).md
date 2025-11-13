@@ -223,12 +223,12 @@ TODO: update photos!!
 
 Refinery before was quite plain and hard to distinguish. Now, with its signature blue crystals, it has a clear 'store room' purpose and look.
 <img alt="ScreenShot00010" src="https://github.com/user-attachments/assets/97d75202-7cad-4f24-bb6c-bd244a20d27c" />
-
+<img alt="ScreenShot00011" src="https://github.com/user-attachments/assets/a971fa75-7deb-4374-87cb-5b9e0b8a9b2c" />
 
 ### B (River / Motherlode)
 B has gotten its own river and giant crystals. The crystals were a very convienient and easy solution to the issue of the jumppad landings being uninentionally allowing players to see and even traverse to the central point.
+<img alt="image" src="https://github.com/user-attachments/assets/7a8ee760-324c-4896-8880-8e5b74ff8ee6" />
 
-<img alt="ScreenShot00011" src="https://github.com/user-attachments/assets/a971fa75-7deb-4374-87cb-5b9e0b8a9b2c" />
 
 
 
