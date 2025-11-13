@@ -154,11 +154,13 @@ I started giving blue their jump pad in a similar way, using the split corridor 
 
 <img alt="blue_launchpads_explained" src="https://github.com/user-attachments/assets/4c6e8672-4a57-4708-8a9d-9c6284d99d37" />
 
-## TODO: Blue Sniper Tower
+## Blue Sniper Tower
 
 Blue also needed a sniper tower. I noticed I could position the jump pad to launch into the river, which gave me an idea to make the tower a giant crystal or geode like I planned to add in the river! I started a white box version of this using simple boxes and the platform static mesh i used for the opposite point
 
 <img alt="blue_snipey" src="https://github.com/user-attachments/assets/734c2095-6ee4-49c5-a0d4-f428d3d2970d" />
+
+It took a while to get back round to this due to other changes grabbing my attention (hence the giant pink crystal) but i got round to finishing this area much later. The platforms are a little less parkoury and more like a staircase. Going anticlockwise leads you to the risky but highly advantegous sniping spot for blue whilst going up clockwise gives a second jumppad that heads straight to the combat arena with the truck inside. I later changed this to a hallway to make it two way and less confusing for those looking out of spawn.
 
 
 ## Crystals
@@ -211,10 +213,14 @@ I ended up trying to make them opaque and the change was a net positive - it fix
 
 I also toned down the emission by using 0.2x the crystal colour parameter, giving the glow a little less brightness and revealing the crystals form a little better
 
-<img width="1410" height="844" alt="image" src="https://github.com/user-attachments/assets/017ad4bf-8b47-4954-ada7-cc852b83d900" />
+<img alt="image" src="https://github.com/user-attachments/assets/017ad4bf-8b47-4954-ada7-cc852b83d900" />
 
 
+## Post-launchpad wall changes
 
+I reinforced all the walls of the map to make it at least harder to parkour outside of bounds. I also marked in the image below a few new hints in launchpad landings / locations.
+
+<img alt="image" src="https://github.com/user-attachments/assets/6e2bf877-e106-4ee6-8511-3a16be8b3f4f" />
 
 
 ## Before and after
