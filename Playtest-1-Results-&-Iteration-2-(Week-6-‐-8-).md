@@ -172,6 +172,7 @@ I decided it was time to do my crystal idea to ensure my capture points were int
 I exported the minecart static mesh as a .fbx and imported it to help with scale
 <img alt="3dsmax_minecart_import" src="https://github.com/user-attachments/assets/f565377d-b2ca-4d66-a1eb-2c1390a5c503" />
 
+
 I started with the easiest crystals - the C or refinery site ones. I decided they will be a neatly cut hexagonal shape, which was quite simple to make using a 6 sided cylinder. I also used this with a slightly random array to create a tightly packed minecart. This could be used for cover around the capture point!
 
 <img alt="image" src="https://github.com/user-attachments/assets/6fe75bde-44bf-4351-9cba-46c4671cecf2" />
@@ -189,6 +190,9 @@ This is the minecart chunk, which peaks over the top of the minecart to show the
 
 <img width="784" height="510" alt="image" src="https://github.com/user-attachments/assets/b9ae62ad-5602-4e33-8ce6-f04278ea8ee2" />
 
+Finally i did the green mountain mine crystals. I had the least idea going in, but messing around with a cone and radial modifier got a really pretty star that would be a great starting point!
+
+<img alt="image" src="https://github.com/user-attachments/assets/b2216694-e8af-4618-88a2-b12bf8c74216" />
 
 
 ### Materials
