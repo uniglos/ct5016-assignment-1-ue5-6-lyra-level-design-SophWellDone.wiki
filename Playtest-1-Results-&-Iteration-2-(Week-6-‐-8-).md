@@ -275,6 +275,7 @@ On example is the boxes, which also inspired me to create inset variants for a b
 * Grenade damage slightly changed
 * Dashes are locked horizontally as mentioned before
 * Launch pads completely override motion to avoid players getting to unintended areas
+* [Team based spawns](https://dev.epicgames.com/community/learning/tutorials/XjBe/unreal-engine-lyra-team-based-spawn-points)
 
 
 # TODO: Questionnaire questions
