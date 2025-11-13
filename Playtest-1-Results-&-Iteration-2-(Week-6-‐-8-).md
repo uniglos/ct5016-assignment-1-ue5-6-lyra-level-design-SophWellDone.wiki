@@ -222,6 +222,23 @@ I reinforced all the walls of the map to make it at least harder to parkour outs
 
 <img alt="image" src="https://github.com/user-attachments/assets/6e2bf877-e106-4ee6-8511-3a16be8b3f4f" />
 
+### Minor Revisons
+### Combat arena - truck and layout
+
+I wanted to replace the unsightly and incorrectly themed truck with something that made more sense. I had the idea for a big refinery that turned the purple river crystal chunks into blue refined crystals. I started with a simple 3ds max model
+
+<img alt="crystal_refiner" src="https://github.com/user-attachments/assets/6b835d42-96e3-4f5f-a402-2ace7a38e11a" />
+
+I exported it in 3 parts to make the materials easier later. Before doing that, I realised the room was way too small to use the model and show off all 4 sides of its machinery. To fix this, i made the room larger and gave the side entrance a nice little ramp whilst i was at it.
+
+<img alt="spaciousrefinercombatarena" src="https://github.com/user-attachments/assets/e919a7b8-4ce9-4bc6-a3a4-e0da9ca43352" />
+
+This was a great improvement that made the room so much more breathable. I finally worked on the interior, giving the refiner a warmer yellow colour to contrast the cooler crystals and reusing my old crystal assets by placing them somewhat into the floor.
+
+<img alt="ScreenShot00011" src="https://github.com/user-attachments/assets/7bbb73d1-46dd-4ca9-89c9-52d2798b65de" />
+
+I was much happier with this room overall now. The layout was better, the cover and doors more useful, the decor more interesting - a giant improvement from the boring room before :)
+
 
 ## Before and after
 ### C (Refinery)
