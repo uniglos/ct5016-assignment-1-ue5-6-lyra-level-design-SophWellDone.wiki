@@ -194,6 +194,15 @@ Finally i did the green mountain mine crystals. I had the least idea going in, b
 
 <img alt="image" src="https://github.com/user-attachments/assets/b2216694-e8af-4618-88a2-b12bf8c74216" />
 
+This ended up being the easiest crystals to make. Whilst its not very poly efficient, i simple made a rock using a hemisphere and noise modifier applied and copied the loose crystal to make ore veins. 
+
+<img width="946" height="583" alt="image" src="https://github.com/user-attachments/assets/c12d97c8-f682-4aaf-9b3c-bdd2470b91e2" />
+
+The goal of this assignment is a cool level, not a decent 3d model after all.
+
+
+
+
 
 ### Materials
 
