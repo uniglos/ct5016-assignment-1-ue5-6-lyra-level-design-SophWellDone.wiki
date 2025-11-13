@@ -239,6 +239,14 @@ This was a great improvement that made the room so much more breathable. I final
 
 I was much happier with this room overall now. The layout was better, the cover and doors more useful, the decor more interesting - a giant improvement from the boring room before :)
 
+## Pickups
+
+My map completely lacked pickups. I didnt put too much thought into these as i could have, mainly just giving each spawn both a rifle/shotgun to choose from and health pickups hidden equally across the map.
+
+However, I also changed health pickups to not have a pad, so there were some pretty fun oppurtunities for floating pickups!
+
+<img alt="ScreenShot00012" src="https://github.com/user-attachments/assets/60414c68-d314-46e0-b2e6-08711928b494" />
+
 
 ## Before and after
 ### C (Refinery)
@@ -251,12 +259,6 @@ Refinery before was quite plain and hard to distinguish. Now, with its signature
 ### B (River / Motherlode)
 B has gotten its own river and giant crystals. The crystals were a very convienient and easy solution to the issue of the jumppad landings being uninentionally allowing players to see and even traverse to the central point.
 <img alt="image" src="https://github.com/user-attachments/assets/7a8ee760-324c-4896-8880-8e5b74ff8ee6" />
-
-
-
-
-
-
 
 
 
