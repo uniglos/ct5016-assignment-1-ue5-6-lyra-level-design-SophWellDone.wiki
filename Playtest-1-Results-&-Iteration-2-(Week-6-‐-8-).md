@@ -285,15 +285,15 @@ On example is the boxes, which also inspired me to create inset variants for a b
 <img alt="ScreenShot00006" src="https://github.com/user-attachments/assets/6bb40874-3313-4335-b345-4702680bcb88" />
 
 
-# TODO: Blueprint changes
+Blueprint changes
 
-* Grenade damage slightly changed
-* Dashes are locked horizontally as mentioned before
+* Grenade damage curve lowered
+* Dashes are locked horizontally as mentioned before  TODO: add screenshot of the bp?
 * Launch pads completely override motion to avoid players getting to unintended areas
 * [Team based spawns](https://dev.epicgames.com/community/learning/tutorials/XjBe/unreal-engine-lyra-team-based-spawn-points)
 
 
-# TODO: Questionnaire questions
+# Questionnaire questions
 
 I found my last set of questions from playtest 1 was quite useful so decided to copy the quesitons and add/tweak to them.
 
