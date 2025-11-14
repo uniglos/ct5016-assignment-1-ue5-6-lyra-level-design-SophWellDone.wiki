@@ -295,9 +295,32 @@ On example is the boxes, which also inspired me to create inset variants for a b
 
 # TODO: Questionnaire questions
 
-- did jump pad landings feel fair?
-- did crystal colour/shape help navigation?
+I found my last set of questions from playtest 1 was quite useful so decided to copy the quesitons and add/tweak to them.
 
+## General layout/navigation changes
+
+To start, I moved the team question to the very start. As the team-based spawning has been implemented for this playtest, results could greatly vary so its important to collect this information. Seeing if jumppads (question 2) and finding all 3 capture points (newly added question 3) are equally useful or easy for each team is important, otherwise the map is very clearly unbalanced.
+
+<img alt="image" src="https://github.com/user-attachments/assets/7d244441-40cf-4858-ab01-bbe97d7e2c4d" />
+ 
+Another new question was about what tools people used to learn the map. This is to check if my time spent on the crystals was worthwile in creating a wordless 'signposting' system for the map mainly by checking it against others - although its good to see if people found the rooms and jumppads identifiable.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a1aa8ac4-e6c1-457a-8a6a-a43e2e3684fc" />
+
+
+
+## Objectives
+
+These questions stayed mostly the same as I needed to gather data on each capture points accessibilty for both teams. However, one tweak I made was referencing the new crystals to help remind respondants which point was which and therefore got more accurate feedback.
+
+<img alt="image" src="https://github.com/user-attachments/assets/010d5b0c-dce1-445f-a81b-0c80cfa7d4dc" />
+
+## Thematic Questions
+Finally, I added two new questions relating to the new decor.
+
+<img alt="image" src="https://github.com/user-attachments/assets/828e60a7-64a0-4846-bd10-9c0065813681" />
+
+15 checked preference over which capture point looked best by ranking them, 16 checked if the machine in the one capture point told a story well and 17 just a general approval rating
 
 
 
