@@ -21,7 +21,7 @@ Question 3 had a little more cause for concern. Blue team seems to be at a disad
 * Blue having fighters closer to spawn could be a distraction / blockade from reaching further into map
 * Certain points (B especially) could be easier to get too or more highly contest so players don't bother exploring further.
 
-## Question 4 to 5
+### Question 4 to 5
 These questions were about how long it takes to rejoin combat after dying.
 
 <img width="926" height="326" alt="image" src="https://github.com/user-attachments/assets/e8a2055f-a68f-4395-8828-03d30c638d91" />
@@ -32,15 +32,28 @@ Most agree that long corridors with no fighting isnt an issue, meaining the scal
 
 While its hard to get an exact number of seconds based on memory, this question gave good insight into the perception of how long it takes. It shows players didnt find it boring, with only a few seconds in most answers and some even just saying 'not many'
 
-## Question 6
+### Question 6 
 
-Question 6 collects some user feedback.
+Question 6 collects some qualitative feedback.
 
 <img width="769" height="600" alt="image" src="https://github.com/user-attachments/assets/cf6f9c9c-9156-478a-b5b7-ca119a3d7509" />
 
 I agreed with the bloom comment - the exposure is very high with the bright sunlight already so the emission from the crystals overwhelms the view as you look out from the jumppad towers
 
 <img width="1526" height="862" alt="too_high_bloom" src="https://github.com/user-attachments/assets/8c3e3055-adeb-49f6-8554-dacd587135d8" />
+
+
+## Questions 7-9
+
+I didnt use these results as much as they are consistent with other results - most capture points are considered fair. These questions may also be biased as some may be inclined to pick the 'reasonable' option to be nice.
+
+<img width="941" height="599" alt="image" src="https://github.com/user-attachments/assets/5e40f350-d314-4efc-8cc8-f6b089cdd771" />
+<img width="927" height="316" alt="image" src="https://github.com/user-attachments/assets/ec0e67d3-c16c-4153-b293-1bace677a466" />
+
+
+A mean of 4.42 stars was reassuring enough to make me feel most players liked the capture points regardless of team.
+
+<img width="927" height="316" alt="image" src="https://github.com/user-attachments/assets/3285f5ff-e06b-4623-8cda-cc274e74f243" />
 
 
 
