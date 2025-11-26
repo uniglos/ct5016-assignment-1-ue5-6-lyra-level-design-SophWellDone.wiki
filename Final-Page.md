@@ -86,9 +86,20 @@ Question 17 shows that this aethstetic is enjoyed too, so
 
 ## What to focus on
 
-### High Priority
+With all of this feedback, I came up with a few final changes I would like to make.
+
 
 * Find out why blue had a slightly harder time getting to capture points
-
-### Low Priority
 * More spawnpoints to stop overlapping player spawns 
+* Fix lighting and emission
+
+## Lighting
+
+<img width="1523" height="853" alt="image" src="https://github.com/user-attachments/assets/992755e0-1e0f-4b62-a973-80511bd81e16" />
+
+To achieve the less exposed 'nightime' look above , I made a few changes. The direction light is now a paler, moonlight tone and the atmosphere is darker. I also turned down the bloom settings for the camera and lowered the emission colour for the crystals.
+
+It is nice but doesnt solve the issue well. I continued tweaking the settings mentioned before and came onto this pinkish-grey stormy atmosphere I was happy with.
+
+<img width="1526" height="857" alt="ScreenShot00013" src="https://github.com/user-attachments/assets/a3f1d39f-c77c-4ab4-9829-496d06d05f28" />
+
