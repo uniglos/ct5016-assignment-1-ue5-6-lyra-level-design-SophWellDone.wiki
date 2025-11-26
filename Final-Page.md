@@ -34,6 +34,21 @@ While its hard to get an exact number of seconds based on memory, this question 
 
 ## Question 6
 
+Question 6 collects some user feedback.
+
+<img width="769" height="600" alt="image" src="https://github.com/user-attachments/assets/cf6f9c9c-9156-478a-b5b7-ca119a3d7509" />
+
+I agreed with the bloom comment - the exposure is very high with the bright sunlight already so the emission from the crystals overwhelms the view as you look out from the jumppad towers
+
+<img width="1526" height="862" alt="too_high_bloom" src="https://github.com/user-attachments/assets/8c3e3055-adeb-49f6-8554-dacd587135d8" />
+
+
 
 ## What to focus on
+
+### High Priority
+
 * Find out why blue had a slightly harder time getting to capture points
+
+### Low Priority
+* More spawnpoints to stop overlapping player spawns 
