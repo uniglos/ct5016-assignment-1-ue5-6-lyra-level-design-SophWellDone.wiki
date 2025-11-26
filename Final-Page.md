@@ -20,3 +20,20 @@ I decided that I wouldnt worry too much about this - more often than not is an i
 Question 3 had a little more cause for concern. Blue team seems to be at a disadvantage, having the lowest score (Only 1 point found during playtest) and also having a lower median and lower quartile. This means that, unless its due to the sample size or team selection, blue players had a noticable disadvantage finding some of the points. This could be for a few reasons, two suggestions being:
 * Blue having fighters closer to spawn could be a distraction / blockade from reaching further into map
 * Certain points (B especially) could be easier to get too or more highly contest so players don't bother exploring further.
+
+## Question 4 to 5
+These questions were about how long it takes to rejoin combat after dying.
+
+<img width="926" height="326" alt="image" src="https://github.com/user-attachments/assets/e8a2055f-a68f-4395-8828-03d30c638d91" />
+
+Most agree that long corridors with no fighting isnt an issue, meaining the scale of the map and positions of the spawns are likely ok!
+
+<img width="122" height="447" alt="image" src="https://github.com/user-attachments/assets/dc2182a7-4fc7-4526-9fe1-6f07c3d07c3c" />
+
+While its hard to get an exact number of seconds based on memory, this question gave good insight into the perception of how long it takes. It shows players didnt find it boring, with only a few seconds in most answers and some even just saying 'not many'
+
+## Question 6
+
+
+## What to focus on
+* Find out why blue had a slightly harder time getting to capture points
