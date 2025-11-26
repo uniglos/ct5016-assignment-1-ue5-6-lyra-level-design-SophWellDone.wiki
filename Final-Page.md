@@ -43,7 +43,7 @@ I agreed with the bloom comment - the exposure is very high with the bright sunl
 <img width="1526" height="862" alt="too_high_bloom" src="https://github.com/user-attachments/assets/8c3e3055-adeb-49f6-8554-dacd587135d8" />
 
 
-## Questions 7-9
+### Questions 7-10
 
 I didnt use these results as much as they are consistent with other results - most capture points are considered fair. These questions may also be biased as some may be inclined to pick the 'reasonable' option to be nice.
 
@@ -55,7 +55,34 @@ A mean of 4.42 stars was reassuring enough to make me feel most players liked th
 
 <img width="927" height="316" alt="image" src="https://github.com/user-attachments/assets/3285f5ff-e06b-4623-8cda-cc274e74f243" />
 
+### Question 11-12
 
+Question 11 didn't recieve many responses, which is understandable as it collected the same information as the questions before.
+
+Getting into the thematic questions, these results are more promising then last playtest.
+
+<img width="908" height="359" alt="image" src="https://github.com/user-attachments/assets/90babe45-4ae8-4309-88ef-bc53cc7affab" />
+
+Factory is less prevelant, and 'mineshaft' and 'fantasy' are mostly agree or somewhat agree
+
+### Question 13-15
+
+<img width="699" height="607" alt="image" src="https://github.com/user-attachments/assets/b31e3f04-974a-4599-b43f-4c784d7a0301" />
+
+Players found the level fun, visually appealing and memorable - but sometimes it was easy to get lost.
+
+<img width="776" height="446" alt="image" src="https://github.com/user-attachments/assets/d98ba1b2-95bf-414c-957f-b23b4c22f446" />
+
+This was nice to see, even if not very constructive :)
+
+
+### Question 16-17
+
+<img width="992" height="780" alt="image" src="https://github.com/user-attachments/assets/968293b1-8623-47ba-8f99-1f664dc9993f" />
+
+Question 16 shows that people really did pick up on the mine theme now, with some suggesting fantasy style uses ("mage tower") etc. which is good!
+
+Question 17 shows that this aethstetic is enjoyed too, so 
 
 ## What to focus on
 
