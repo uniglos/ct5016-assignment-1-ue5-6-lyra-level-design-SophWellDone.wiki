@@ -37,24 +37,24 @@ While its hard to get an exact number of seconds based on memory, this question 
 
 Question 6 collects some qualitative feedback.
 
-<img width="769" height="600" alt="image" src="https://github.com/user-attachments/assets/cf6f9c9c-9156-478a-b5b7-ca119a3d7509" />
+<img alt="image" src="https://github.com/user-attachments/assets/cf6f9c9c-9156-478a-b5b7-ca119a3d7509" />
 
 I agreed with the bloom comment - the exposure is very high with the bright sunlight already so the emission from the crystals overwhelms the view as you look out from the jumppad towers
 
-<img width="1526" height="862" alt="too_high_bloom" src="https://github.com/user-attachments/assets/8c3e3055-adeb-49f6-8554-dacd587135d8" />
+<img alt="too_high_bloom" src="https://github.com/user-attachments/assets/8c3e3055-adeb-49f6-8554-dacd587135d8" />
 
 
 ### Questions 7-10
 
 I didnt use these results as much as they are consistent with other results - most capture points are considered fair. These questions may also be biased as some may be inclined to pick the 'reasonable' option to be nice.
 
-<img width="941" height="599" alt="image" src="https://github.com/user-attachments/assets/5e40f350-d314-4efc-8cc8-f6b089cdd771" />
-<img width="927" height="316" alt="image" src="https://github.com/user-attachments/assets/ec0e67d3-c16c-4153-b293-1bace677a466" />
+<img alt="image" src="https://github.com/user-attachments/assets/5e40f350-d314-4efc-8cc8-f6b089cdd771" />
+<img alt="image" src="https://github.com/user-attachments/assets/ec0e67d3-c16c-4153-b293-1bace677a466" />
 
 
 A mean of 4.42 stars was reassuring enough to make me feel most players liked the capture points regardless of team.
 
-<img width="927" height="316" alt="image" src="https://github.com/user-attachments/assets/3285f5ff-e06b-4623-8cda-cc274e74f243" />
+<img  alt="image" src="https://github.com/user-attachments/assets/3285f5ff-e06b-4623-8cda-cc274e74f243" />
 
 ### Question 11-12
 
@@ -62,24 +62,24 @@ Question 11 didn't recieve many responses, which is understandable as it collect
 
 Getting into the thematic questions, these results are more promising then last playtest.
 
-<img width="908" height="359" alt="image" src="https://github.com/user-attachments/assets/90babe45-4ae8-4309-88ef-bc53cc7affab" />
+<img alt="image" src="https://github.com/user-attachments/assets/90babe45-4ae8-4309-88ef-bc53cc7affab" />
 
 Factory is less prevelant, and 'mineshaft' and 'fantasy' are mostly agree or somewhat agree
 
 ### Question 13-15
 
-<img width="699" height="607" alt="image" src="https://github.com/user-attachments/assets/b31e3f04-974a-4599-b43f-4c784d7a0301" />
+<img alt="image" src="https://github.com/user-attachments/assets/b31e3f04-974a-4599-b43f-4c784d7a0301" />
 
 Players found the level fun, visually appealing and memorable - but sometimes it was easy to get lost.
 
-<img width="776" height="446" alt="image" src="https://github.com/user-attachments/assets/d98ba1b2-95bf-414c-957f-b23b4c22f446" />
+<img alt="image" src="https://github.com/user-attachments/assets/d98ba1b2-95bf-414c-957f-b23b4c22f446" />
 
 This was nice to see, even if not very constructive :)
 
 
 ### Question 16-17
 
-<img width="992" height="780" alt="image" src="https://github.com/user-attachments/assets/968293b1-8623-47ba-8f99-1f664dc9993f" />
+<img alt="image" src="https://github.com/user-attachments/assets/968293b1-8623-47ba-8f99-1f664dc9993f" />
 
 Question 16 shows that people really did pick up on the mine theme now, with some suggesting fantasy style uses ("mage tower") etc. which is good!
 
@@ -98,21 +98,23 @@ With all of this feedback, I came up with a few final changes I would like to ma
 
 My first attempt focused on the environment settings.
 
-<img width="1523" height="853" alt="image" src="https://github.com/user-attachments/assets/992755e0-1e0f-4b62-a973-80511bd81e16" />
+<img  alt="image" src="https://github.com/user-attachments/assets/992755e0-1e0f-4b62-a973-80511bd81e16" />
 
 To achieve the less exposed 'nightime' look above , I made a few changes. The direction light is now a paler, moonlight tone and the atmosphere is darker. I also turned down the bloom settings for the camera and lowered the emission colour for the crystals.
 
 I realised I would have to do more work. I changed the crystals so they had a white colour and only slightly emitted their crystal colour but they were still weirdly blown out
 
-<img width="1121" height="695" alt="image" src="https://github.com/user-attachments/assets/e363789e-f1c0-4256-94b3-47c94db73043" />
+<img alt="image" src="https://github.com/user-attachments/assets/e363789e-f1c0-4256-94b3-47c94db73043" />
 
 I realised that this may be due to the auto-exposure Unreal was doing. As the interiors are not lit well, the outside is much brighter and the contrast is too high. I started lighting the spawn rooms to see if it would make a noticable difference.
 
-<img width="1526" height="827" alt="ScreenShot00014" src="https://github.com/user-attachments/assets/fe41106a-066f-47d7-8842-b51e207e3998" />
-<img width="1526" height="827" alt="ScreenShot00015" src="https://github.com/user-attachments/assets/afbfbb76-ce83-4fc9-943a-95f6c72cfcec" />
+<img alt="ScreenShot00014" src="https://github.com/user-attachments/assets/fe41106a-066f-47d7-8842-b51e207e3998" />
+<img alt="ScreenShot00015" src="https://github.com/user-attachments/assets/afbfbb76-ce83-4fc9-943a-95f6c72cfcec" />
 
 It didn't, unfortunately - the emissive colours are too bright still. I had to adjust the exposure manually to get good results in the end, changing the sun to make a sunset sky/lighting conditions
 
 <img width="1526" height="827" alt="ScreenShot00016" src="https://github.com/user-attachments/assets/ed719c93-7c0d-445c-89b8-35b52512f279" />
 
-I am happy with this lighting. I also added a prefab with a small direction light attached to create detail lighting in places that could use it but it was rarely used as the crystals somewhat serve this function already.
+I am happy with this global lighting. An even better decision added a prefab with a small direction light attached to create detail lighting in places that could use it. This was great for highlighting entrances to points
+
+<img width="1526" height="827" alt="ScreenShot00026" src="https://github.com/user-attachments/assets/397991fa-39b4-44d8-a666-1eb2f5174cdf" />
