@@ -96,11 +96,23 @@ With all of this feedback, I came up with a few final changes I would like to ma
 
 ## Lighting
 
+My first attempt focused on the environment settings.
+
 <img width="1523" height="853" alt="image" src="https://github.com/user-attachments/assets/992755e0-1e0f-4b62-a973-80511bd81e16" />
 
 To achieve the less exposed 'nightime' look above , I made a few changes. The direction light is now a paler, moonlight tone and the atmosphere is darker. I also turned down the bloom settings for the camera and lowered the emission colour for the crystals.
 
-It is nice but doesnt solve the issue well. I continued tweaking the settings mentioned before and came onto this pinkish-grey stormy atmosphere I was happy with.
+I realised I would have to do more work. I changed the crystals so they had a white colour and only slightly emitted their crystal colour but they were still weirdly blown out
 
-<img width="1526" height="857" alt="ScreenShot00013" src="https://github.com/user-attachments/assets/a3f1d39f-c77c-4ab4-9829-496d06d05f28" />
+<img width="1121" height="695" alt="image" src="https://github.com/user-attachments/assets/e363789e-f1c0-4256-94b3-47c94db73043" />
 
+I realised that this may be due to the auto-exposure Unreal was doing. As the interiors are not lit well, the outside is much brighter and the contrast is too high. I started lighting the spawn rooms to see if it would make a noticable difference.
+
+<img width="1526" height="827" alt="ScreenShot00014" src="https://github.com/user-attachments/assets/fe41106a-066f-47d7-8842-b51e207e3998" />
+<img width="1526" height="827" alt="ScreenShot00015" src="https://github.com/user-attachments/assets/afbfbb76-ce83-4fc9-943a-95f6c72cfcec" />
+
+It didn't, unfortunately - the emissive colours are too bright still. I had to adjust the exposure manually to get good results in the end, changing the sun to make a sunset sky/lighting conditions
+
+<img width="1526" height="827" alt="ScreenShot00016" src="https://github.com/user-attachments/assets/ed719c93-7c0d-445c-89b8-35b52512f279" />
+
+I am happy with this lighting. I also added a prefab with a small direction light attached to create detail lighting in places that could use it but it was rarely used as the crystals somewhat serve this function already.
