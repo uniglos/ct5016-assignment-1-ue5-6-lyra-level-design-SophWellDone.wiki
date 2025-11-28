@@ -22,6 +22,8 @@ Question 3 had a little more cause for concern. Blue team seems to be at a disad
 * Blue having fighters closer to spawn could be a distraction / blockade from reaching further into map
 * Certain points (B especially) could be easier to get too or more highly contest so players don't bother exploring further.
 
+I decided not to look into this as there were other more prevelant issues, but the two suggestions above would be a potential improvement if the level was still being worked on in the future.
+
 ### Question 4 to 5
 These questions were about how long it takes to rejoin combat after dying.
 
@@ -90,9 +92,9 @@ Question 17 shows that this aethstetic is enjoyed too, so
 With all of this feedback, I came up with a few final changes I would like to make.
 
 
-* Find out why blue had a slightly harder time getting to capture points
-* More spawnpoints to stop overlapping player spawns 
 * Fix lighting and emission
+* More spawnpoints to stop overlapping player spawns 
+
 
 ## Lighting
 
@@ -120,3 +122,8 @@ I am happy with this global lighting. An even better decision added a prefab wit
 <img width="1526" height="827" alt="ScreenShot00026" src="https://github.com/user-attachments/assets/397991fa-39b4-44d8-a666-1eb2f5174cdf" />
 <img width="1526" height="827" alt="BlueLaunchpads" src="https://github.com/user-attachments/assets/8f910057-cec8-429a-94cb-b49fc7662748" />
 
+# Week 10
+
+## Better Spawnpoints
+
+The spawnpoints themselves were a bit too limited, so I made sure both teams had atleast 8 unique locations to pick from. I also made sure they were rotated to give a good view of the exits, as spawning in just to turn 180 degrees each time is frustrating.
