@@ -85,7 +85,7 @@ This was nice to see, even if not very constructive :)
 
 Question 16 shows that people really did pick up on the mine theme now, with some suggesting fantasy style uses ("mage tower") etc. which is good!
 
-Question 17 shows that this aethstetic is enjoyed too, so 
+Question 17 shows that this aethstetic is enjoyed too. 
 
 ## What to focus on
 
@@ -119,8 +119,8 @@ It didn't, unfortunately - the emissive colours are too bright still. I had to a
 
 I am happy with this global lighting. An even better decision added a prefab with a small direction light attached to create detail lighting in places that could use it. This was great for highlighting entrances to points
 
-<img width="1526" height="827" alt="ScreenShot00026" src="https://github.com/user-attachments/assets/397991fa-39b4-44d8-a666-1eb2f5174cdf" />
-<img width="1526" height="827" alt="BlueLaunchpads" src="https://github.com/user-attachments/assets/8f910057-cec8-429a-94cb-b49fc7662748" />
+<img alt="ScreenShot00026" src="https://github.com/user-attachments/assets/397991fa-39b4-44d8-a666-1eb2f5174cdf" />
+<img alt="BlueLaunchpads" src="https://github.com/user-attachments/assets/8f910057-cec8-429a-94cb-b49fc7662748" />
 
 # Week 10
 
