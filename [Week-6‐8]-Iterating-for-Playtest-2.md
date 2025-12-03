@@ -263,7 +263,6 @@ However, I also changed health pickups to not have a pad, so there were some pre
 
 ## Before and after
 ### C (Refinery)
-TODO: update photos!! 
 
 Refinery before was quite plain and hard to distinguish. Now, with its signature blue crystals, it has a clear 'store room' purpose and look.
 <img alt="ScreenShot00010" src="https://github.com/user-attachments/assets/97d75202-7cad-4f24-bb6c-bd244a20d27c" />
