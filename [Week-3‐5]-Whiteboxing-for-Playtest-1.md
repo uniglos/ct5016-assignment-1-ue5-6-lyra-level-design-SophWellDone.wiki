@@ -139,7 +139,7 @@ The layout questions purpose was to warn me about players getting stuck, lost or
 
 I made sure to ask for both their team and opinion on attacking/defending seperately. This ensures the results match their expected difficulty based on proximity to the control point, as well as seeing if the points are too hard to attack/defend for any team in general.
 
-<img width="1193" height="1141" alt="image" src="https://github.com/user-attachments/assets/6e0dabd3-0e63-44b0-8032-dc49367b21cb" />
+<img alt="image" src="https://github.com/user-attachments/assets/6e0dabd3-0e63-44b0-8032-dc49367b21cb" />
 
 
 
@@ -148,7 +148,7 @@ I made sure to ask for both their team and opinion on attacking/defending sepera
 <img alt="image" src="https://github.com/user-attachments/assets/4f0d21bb-9740-4898-b347-3eb1c52ce78f" />
 
 I also asked players to describe the map in a few words to get the theme in their own words.
-<img width="1127" height="144" alt="image" src="https://github.com/user-attachments/assets/e38d5033-e5d2-4c99-8d4e-d2266382aa8a" />
+<img alt="image" src="https://github.com/user-attachments/assets/e38d5033-e5d2-4c99-8d4e-d2266382aa8a" />
 
 
 
